@@ -1451,7 +1451,7 @@
           </div>
           <div class="surface-footer">
             <div class="sf-item">
-              <div class="sf-val">24</div>
+              <div class="sf-val">26</div>
               <div class="sf-lbl">ML &amp; AI Projects</div>
             </div>
             <div class="sf-item">
@@ -1485,7 +1485,7 @@
           </div>
           <div class="metrics-grid">
             <div class="metric-cell">
-              <div class="metric-num">24</div>
+              <div class="metric-num">26</div>
               <div class="metric-lbl">Major ML Projects</div>
             </div>
             <div class="metric-cell">
@@ -1855,6 +1855,44 @@
         "presentation": null,
         "demo": "https://easyply-blond.vercel.app",
         "featured": true
+      },
+      {
+        "title": "Biomedical Multi-Label Text Classification (LitCovid: CBOW vs. Multi-Scale CNN)",
+        "date": "2026",
+        "category": "Deep Learning & NLP",
+        "tags": [
+          "PyTorch",
+          "Multi-Scale 1D-CNN",
+          "CBOW",
+          "Multi-Label NLP",
+          "Class Weighting",
+          "LitCovid"
+        ],
+        "desc": "M2IA Deep Learning for NLP lab on 31,199 LitCovid biomedical articles (7 topics, 96,857-word vocab). Compares CBOW (50/100-dim) vs. Multi-Scale 1D-CNN (kernels 2/3/5): CNN reaches 0.8609 Micro-F1 in 131s (~2.5x faster), CBOW-100 reaches 0.7695 Macro-F1, and positive-class weighting boosts minority Transmission recall from 0.12 to 0.90.",
+        "github": "https://github.com/nourou-dine-cisse/Biomedical-Text-Classification-PyTorch",
+        "report": "https://raw.githubusercontent.com/nourou-dine-cisse/Biomedical-Text-Classification-PyTorch/main/Report_Lab_1.pdf",
+        "presentation": null,
+        "demo": null,
+        "featured": false
+      },
+      {
+        "title": "Neural Language Modeling on TinyStories (N-Gram MLP vs. Regularized LSTMs)",
+        "date": "2026",
+        "category": "Deep Learning & NLP",
+        "tags": [
+          "PyTorch",
+          "Autoregressive LSTM",
+          "Variational Dropout",
+          "Neural N-Gram",
+          "Perplexity",
+          "TinyStories"
+        ],
+        "desc": "M2IA Deep Learning for NLP lab on 110,000 TinyStories (17.49M tokens, 78,257 vocab) comparing neural n-gram MLPs (context 2/4) against autoregressive LSTMs (baseline, word dropout, variational dropout). Variational-dropout LSTM reaches 42.57 test perplexity and generates grammatical English stories after 1 epoch.",
+        "github": "https://github.com/nourou-dine-cisse/Neural-Language-Modeling-TinyStories",
+        "report": "https://raw.githubusercontent.com/nourou-dine-cisse/Neural-Language-Modeling-TinyStories/main/Lab_2_Mouhamed_Cisse/Report_Lab_2.pdf",
+        "presentation": null,
+        "demo": null,
+        "featured": false
       },
       {
         "title": "Reinforcement Learning from Scratch on Gymnasium",
@@ -2272,6 +2310,16 @@
         title: 'EasyPly : plateforme IA de suivi de candidatures de stage',
         category: 'IA d’entreprise et agents',
         desc: 'Application fullstack de suivi de candidatures déployée sur Vercel avec Supabase PostgreSQL (et mode local SQLite / Docker). Archive les offres depuis une URL ou du texte, suit le pipeline et les relances, et utilise LangChain + Cloudflare Workers AI (avec repli local) pour l’extraction d’offres et la rédaction de lettres de motivation sous consentement.'
+      },
+      'Biomedical Multi-Label Text Classification (LitCovid: CBOW vs. Multi-Scale CNN)': {
+        title: 'Classification multi-label biomédicale (LitCovid : CBOW vs. CNN multi-échelles)',
+        category: 'Apprentissage profond et TAL',
+        desc: 'TP Deep Learning for NLP (M2IA) sur 31 199 articles biomédicaux LitCovid (7 thèmes, vocabulaire de 96 857 mots). Compare CBOW (50/100-dim) et CNN 1D multi-échelles (noyaux 2/3/5) : le CNN atteint 0,8609 en Micro-F1 en 131 s (~2,5x plus rapide), CBOW-100 atteint 0,7695 en Macro-F1 et la pondération de classes fait passer le rappel Transmission de 0,12 à 0,90.'
+      },
+      'Neural Language Modeling on TinyStories (N-Gram MLP vs. Regularized LSTMs)': {
+        title: 'Modélisation de langage neuronale sur TinyStories (N-Gram MLP vs. LSTM régularisés)',
+        category: 'Apprentissage profond et TAL',
+        desc: 'TP Deep Learning for NLP (M2IA) sur 110 000 histoires TinyStories (17,49 M tokens, 78 257 mots) comparant des MLP n-grammes (contexte 2/4) à des LSTM autorégressifs (baseline, word dropout, variational dropout). Le LSTM à variational dropout atteint 42,57 de perplexité test et génère des récits cohérents en 1 époque.'
       },
       'Reinforcement Learning from Scratch on Gymnasium': {
         title: 'Apprentissage par renforcement from scratch sur Gymnasium',
