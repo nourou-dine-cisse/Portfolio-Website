@@ -958,6 +958,30 @@
       margin-bottom: 11px
     }
 
+    .obadge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: .67rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: #15803d;
+      margin-bottom: 11px
+    }
+
+    [data-theme="dark"] .obadge {
+      color: #4ade80
+    }
+
+    .obadge-dot {
+      width: 6px;
+      height: 6px;
+      background: #22c55e;
+      border-radius: 50%;
+      animation: blink 2s infinite
+    }
+
     .pcat {
       font-size: .68rem;
       font-weight: 700;
@@ -1478,7 +1502,7 @@
         </div>
         <div class="stats">
           <div class="sc">
-            <div class="sn" data-to="20">0</div>
+            <div class="sn" data-to="23">0</div>
             <div class="sl">Major ML Projects</div>
           </div>
           <div class="sc">
@@ -1513,18 +1537,20 @@
           <h3>AI · Machine Learning</h3>
           <div class="tags">
             <span class="tag hi">Deep Learning</span><span class="tag hi">Reinforcement Learning</span><span
-              class="tag hi">Computer Vision</span><span class="tag hi">NLP</span><span class="tag hi">Graph Neural
-              Networks</span><span class="tag">LLMs</span><span class="tag">Generative AI</span><span
-              class="tag">Transformers</span><span class="tag">Fine-tuning</span><span class="tag">Model
-              Deployment</span>
+              class="tag hi">Computer Vision</span><span class="tag hi">Vision-Language Models</span><span
+              class="tag hi">NLP</span><span class="tag hi">Graph Neural
+              Networks</span><span class="tag">LLMs</span><span class="tag">Multi-Task Learning</span><span
+              class="tag">Generative AI</span><span class="tag">Transformers</span><span class="tag">Fine-tuning</span><span
+              class="tag">Model Deployment</span>
           </div>
         </div>
         <div class="sg">
           <h3>Frameworks</h3>
           <div class="tags">
             <span class="tag hi">PyTorch</span><span class="tag hi">PyTorch Geometric</span><span
-              class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag hi">Scikit-Learn</span><span
-              class="tag">HuggingFace</span><span class="tag">Statsmodels</span>
+              class="tag hi">Gymnasium</span><span class="tag">TensorFlow</span><span class="tag">Keras</span><span
+              class="tag hi">Scikit-Learn</span><span class="tag">HuggingFace</span><span class="tag">FAISS</span><span
+              class="tag">Statsmodels</span>
           </div>
         </div>
         <div class="sg">
@@ -1638,7 +1664,7 @@
           <div>
             <div class="esc">ENSIIE · Université Paris-Saclay</div>
             <div class="edg">Double Degree ENSIIE–M2IA · Université Paris-Saclay</div>
-            <div class="edd">M2IA courses: Data Readiness and Evaluation in AI Systems, NLP Today, Deep Learning for NLP, Information Retrieval 2: Recent Advances, Reinforcement Learning, Probabilistic Generative Models, Advanced Optimization and Automated ML, Scientific Machine Learning, and Signal Processing M2 (chosen option).</div>
+            <div class="edd">M2IA &amp; ENSIIE courses: Data Readiness and Evaluation in AI Systems, NLP Today, Deep Learning for NLP, Information Retrieval 2: Recent Advances, Reinforcement Learning, Probabilistic Graphical Models (PGM), Probabilistic Generative Models, Advanced Optimization and Automated ML, Scientific Machine Learning, and Signal Processing M2 (chosen option).</div>
           </div>
         </div>
         <div class="ec">
@@ -1742,6 +1768,65 @@
     //  PROJECTS  —  add new entries here to extend the portfolio
     // ═══════════════════════════════════════════════════════════════════════
     const PROJECTS = [
+      {
+        "title": "Neural Delta Hedging & Implied Volatility Surface Dynamics",
+        "date": "2026",
+        "category": "Quantitative Finance",
+        "tags": [
+          "PyTorch",
+          "Multi-Task Learning",
+          "Hull-White",
+          "Regime Switching",
+          "Huber Loss",
+          "VaR / CVaR"
+        ],
+        "desc": "Solo ENSIIE 3A Machine Learning project on 510,249 daily SPY option pairs evaluated over 84 rolling out-of-sample months (2013 to 2019). Combines a Hull-White structural baseline, volatility regime classifier (ROC-AUC 0.8859), bounded convex-hull neural gating, and a joint multi-task network achieving 11.29% global hedging gain (+8.01% crisis alpha) and 13.0% lower max loss vs. Black-Scholes.",
+        "github": "https://github.com/nourou-dine-cisse/Neural-Delta-Hedging-IV-Surface-Dynamics",
+        "report": "https://raw.githubusercontent.com/nourou-dine-cisse/Neural-Delta-Hedging-IV-Surface-Dynamics/main/Final_Report_Delta_Hedging_IV_Dynamics.pdf",
+        "presentation": null,
+        "demo": null,
+        "featured": true
+      },
+      {
+        "title": "ColPali: Visual Document Retrieval & 310-Page PDF Benchmark",
+        "date": "2026",
+        "category": "Computer Vision",
+        "tags": [
+          "ColQwen2",
+          "Vision-Language Models",
+          "Byaldi MaxSim",
+          "Docling OCR",
+          "FAISS",
+          "ViDoRe"
+        ],
+        "desc": "ENSIIE / Université Paris-Saclay IR2 reproduction and testbed of ColPali (ICLR 2025). Reproduces ViDoRe benchmarks (DocVQA 0.5514, ArxivQA 0.8811) and evaluates 310 PDF pages across 50 blind-audited queries: multivector ColQwen2 reaches 0.7526 nDCG@5 vs. 0.5340 for BM25 OCR (+0.2186, p = 0.0006) and 0.4096 for dense mean pooling, in a 57.06 MB index at 199 ms/query.",
+        "github": "https://github.com/Eman-Sarfraz/ColPali-",
+        "report": null,
+        "presentation": null,
+        "demo": null,
+        "featured": true
+      },
+      {
+        "title": "Reinforcement Learning from Scratch on Gymnasium",
+        "date": "2026 · Ongoing",
+        "dateFr": "2026 · En cours",
+        "category": "Reinforcement Learning",
+        "tags": [
+          "Python",
+          "NumPy",
+          "Gymnasium",
+          "Policy Iteration",
+          "Value Iteration",
+          "Monte Carlo"
+        ],
+        "desc": "Ongoing from-first-principles RL suite in pure Python and NumPy on Farama Gymnasium environments. Implements Model-Based Dynamic Programming (Policy Iteration, Value Iteration) and Model-Free Monte Carlo Control on CliffWalking-v1 and slippery FrozenLake-v1 (8x8) with recorded rollout videos, expanding next to Temporal Difference (SARSA, Q-Learning) and Deep RL (DQN).",
+        "github": "https://github.com/nourou-dine-cisse/Gymnasium-RL-From-Scratch",
+        "report": null,
+        "presentation": null,
+        "demo": null,
+        "featured": false,
+        "ongoing": true
+      },
       {
         "title": "Examining the Effect of Face Accessories on VLM Evaluation",
         "date": "2026",
@@ -2123,6 +2208,21 @@
     ];
 
     const PROJECT_FR = {
+      'Neural Delta Hedging & Implied Volatility Surface Dynamics': {
+        title: 'Couverture delta neuronale et dynamique de la surface de volatilité implicite',
+        category: 'Finance quantitative',
+        desc: 'Projet individuel de machine learning à l’ENSIIE sur 510 249 paires journalières d’options SPY évaluées sur 84 mois glissants hors échantillon (2013 à 2019). Combine une base structurelle Hull-White, un classifieur de régimes de volatilité (ROC-AUC 0,8859), un gating neuronal borné sur enveloppe convexe et un réseau multi-tâches conjoint atteignant 11,29 % de gain global (+8,01 % d’alpha de crise) et une réduction de 13,0 % de la perte maximale face à Black-Scholes.'
+      },
+      'ColPali: Visual Document Retrieval & 310-Page PDF Benchmark': {
+        title: 'ColPali : recherche de documents visuels par VLM et benchmark PDF de 310 pages',
+        category: 'Vision par ordinateur',
+        desc: 'Reproduction scientifique et banc d’essai de ColPali (ICLR 2025) au séminaire IR2 (ENSIIE / Université Paris-Saclay). Reproduit ViDoRe (DocVQA 0,5514, ArxivQA 0,8811) et évalue 310 pages PDF sur 50 requêtes auditées à l’aveugle : ColQwen2 multivecteur atteint 0,7526 de nDCG@5 contre 0,5340 pour BM25 OCR (+0,2186, p = 0,0006) et 0,4096 pour le mean pooling dense, dans un index de 57,06 Mo à 199 ms/requête.'
+      },
+      'Reinforcement Learning from Scratch on Gymnasium': {
+        title: 'Apprentissage par renforcement from scratch sur Gymnasium',
+        category: 'Apprentissage par renforcement',
+        desc: 'Projet en cours implémentant de zéro en Python et NumPy les algorithmes fondamentaux de RL sur Farama Gymnasium : programmation dynamique basée modèle (Policy Iteration, Value Iteration) et contrôle Monte Carlo sans modèle sur CliffWalking-v1 et FrozenLake-v1 (8x8 glissant) avec vidéos de rollouts, en cours d’extension vers SARSA, Q-Learning et DQN.'
+      },
       'Autoregressive Transformer Decoder from Scratch': {
         title: 'Décodeur Transformer autorégressif conçu de zéro',
         category: 'Apprentissage profond et TAL',
@@ -2231,6 +2331,7 @@
       'Deep Learning & NLP': 'Apprentissage profond et TAL',
       'Enterprise AI & Agents': 'IA d’entreprise et agents',
       'Quantitative Finance': 'Finance quantitative',
+      'Reinforcement Learning': 'Apprentissage par renforcement',
       'Cybersecurity & GNN': 'Cybersécurité et réseaux de neurones graphes',
       'Data Engineering': 'Ingénierie des données',
       'Statistics & Biostats': 'Statistiques et biostatistique'
@@ -2304,7 +2405,7 @@
       'Exchange Semester': 'Semestre d’échange',
       'Neural Networks & ML, Applied AI (NLP, Computer Vision, LLMs), Generalized Linear Models, Time Series (ARIMA/Box-Jenkins), Financial Markets & Derivatives: stochastic calculus and Black-Scholes.': 'Réseaux de neurones et machine learning, IA appliquée (TAL, vision par ordinateur, LLM), modèles linéaires généralisés, séries temporelles (ARIMA/Box-Jenkins), marchés financiers et produits dérivés : calcul stochastique et Black-Scholes.',
       'Double Degree ENSIIE–M2IA · Université Paris-Saclay': 'Double diplôme ENSIIE–M2IA · Université Paris-Saclay',
-      'M2IA courses: Data Readiness and Evaluation in AI Systems, NLP Today, Deep Learning for NLP, Information Retrieval 2: Recent Advances, Reinforcement Learning, Probabilistic Generative Models, Advanced Optimization and Automated ML, Scientific Machine Learning, and Signal Processing M2 (chosen option).': 'Cours du M2IA : Data Readiness and Evaluation in AI Systems, NLP Today, Deep Learning for NLP, Information Retrieval 2 : Recent Advances, Reinforcement Learning, Probabilistic Generative Models, Advanced Optimization and Automated ML, Scientific Machine Learning et Signal Processing M2 (option choisie).',
+      'M2IA & ENSIIE courses: Data Readiness and Evaluation in AI Systems, NLP Today, Deep Learning for NLP, Information Retrieval 2: Recent Advances, Reinforcement Learning, Probabilistic Graphical Models (PGM), Probabilistic Generative Models, Advanced Optimization and Automated ML, Scientific Machine Learning, and Signal Processing M2 (chosen option).': 'Cours du M2IA & ENSIIE : Data Readiness and Evaluation in AI Systems, NLP Today, Deep Learning for NLP, Information Retrieval 2 : Recent Advances, Reinforcement Learning, Modèles Graphiques Probabilistes (PGM), Modèles Génératifs Probabilistes, Advanced Optimization and Automated ML, Scientific Machine Learning et Signal Processing M2 (option choisie).',
       'Probability, Statistics, Stochastic Processes, Data Analysis, Machine Learning, Deep Learning, Graph Theory and Markov Chains.': 'Probabilités, statistiques, processus stochastiques, analyse de données, machine learning, deep learning, théorie des graphes et chaînes de Markov.',
       'CPGE MP*: Classe Préparatoire aux Grandes Écoles': 'CPGE MP* : classe préparatoire aux grandes écoles',
       "Intensive two-year program in advanced mathematics, physics, and computer science for France's top engineering schools.": 'Formation intensive de deux ans en mathématiques avancées, physique et informatique, préparant aux concours des grandes écoles d’ingénieurs.',
@@ -2491,7 +2592,7 @@
     // ═══════════════════════════════════════════════════════════════════════
     //  SKILLS — floating ambient cloud + ticker
     // ═══════════════════════════════════════════════════════════════════════
-    const SKILL_POOL = ['PyTorch', 'GNN', 'Computer Vision', 'NLP', 'BLIP', 'FastAPI', 'SARIMA', 'ResNet50', 'Deep Learning', 'RL', 'HuggingFace', 'Transformers', 'LLMs', 'Scikit-Learn', 'Docker', 'FastText', 'PyTorch Geometric', 'Oracle', 'Streamlit', 'Pandas'];
+    const SKILL_POOL = ['PyTorch', 'ColPali', 'GNN', 'Computer Vision', 'NLP', 'Gymnasium', 'FastAPI', 'Multi-Task Learning', 'SARIMA', 'ResNet50', 'Deep Learning', 'RL', 'HuggingFace', 'Transformers', 'LLMs', 'Scikit-Learn', 'Docker', 'FAISS', 'PyTorch Geometric', 'Oracle', 'Streamlit', 'Pandas'];
 
     // Floating skill labels on the hero neural-canvas graph
     function launchSkill() {
@@ -2521,7 +2622,7 @@
     (function () {
       const el = document.getElementById('ticker-val');
       if (!el) return;
-      const list = ['PyTorch & PyTorch Geometric', 'Graph Neural Networks', 'Computer Vision (ResNet, BLIP)', 'NLP & Transformers', 'Reinforcement Learning', 'FastAPI + Oracle Cloud', 'SARIMA & Time Series'];
+      const list = ['PyTorch & PyTorch Geometric', 'Vision-Language Retrieval (ColPali)', 'Neural Delta Hedging & Quant ML', 'Reinforcement Learning (Gymnasium)', 'Graph Neural Networks', 'NLP & Transformers', 'FastAPI + LangGraph RAG'];
       let idx = 0;
       function typeWord(word, done) {
         let i = 0;
@@ -2635,19 +2736,21 @@
         const title = localized.title || p.title;
         const category = currentLanguage === 'fr' ? (CATEGORY_FR[p.category] || p.category) : p.category;
         const description = localized.desc || p.desc;
+        const dateText = (currentLanguage === 'fr' && p.dateFr) ? p.dateFr : p.date;
         const d = document.createElement('div');
         d.className = 'pc' + (p.featured ? ' feat' : '');
         const codeLabel = currentLanguage === 'fr' ? 'Code' : 'Code';
-        const reportLabel = currentLanguage === 'fr' ? 'Rapport' : 'Report';
+        const reportLabel = currentLanguage === 'fr' ? (p.reportLabelFr || 'Rapport') : (p.reportLabel || 'Report');
         const presentationLabel = currentLanguage === 'fr' ? 'Présentation' : 'Presentation';
         const demoLabel = currentLanguage === 'fr' ? 'Démo' : 'Demo';
         const featuredLabel = currentLanguage === 'fr' ? 'À la une' : 'Featured';
+        const ongoingLabel = currentLanguage === 'fr' ? 'En cours' : 'Ongoing';
         const gh = p.github ? `<a href="${p.github}" target="_blank" rel="noopener noreferrer" class="plink btn-code" title="View Source Code on GitHub"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>${codeLabel}</a>` : '';
         const rep = p.report ? `<a href="${documentViewerUrl(p.report)}" target="_blank" rel="noopener noreferrer" class="plink btn-rep" title="Open Technical Report / Research Paper"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>${reportLabel}</a>` : '';
         const pres = p.presentation ? `<a href="${documentViewerUrl(p.presentation)}" target="_blank" rel="noopener noreferrer" class="plink btn-pres" title="Open Presentation Deck / Defense Slides"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>${presentationLabel}</a>` : '';
         const dm = p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener noreferrer" class="plink btn-demo" style="color:var(--pri)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>${demoLabel}</a>` : '';
-        const fb = p.featured ? `<div class="fbadge"><svg width="10" height="10" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>${featuredLabel}</div>` : '';
-        d.innerHTML = `${fb}<div class="pcat">${category}</div><div class="ptitle">${title}</div><div class="pdate">${p.date}</div><div class="pdesc">${description}</div><div class="ptags">${p.tags.map(t => `<span class="ptag">${t}</span>`).join('')}</div><div class="plinks">${gh}${rep}${pres}${dm}</div>`;
+        const fb = p.featured ? `<div class="fbadge"><svg width="10" height="10" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>${featuredLabel}</div>` : (p.ongoing ? `<div class="obadge"><span class="obadge-dot"></span>${ongoingLabel}</div>` : '');
+        d.innerHTML = `${fb}<div class="pcat">${category}</div><div class="ptitle">${title}</div><div class="pdate">${dateText}</div><div class="pdesc">${description}</div><div class="ptags">${p.tags.map(t => `<span class="ptag">${t}</span>`).join('')}</div><div class="plinks">${gh}${rep}${pres}${dm}</div>`;
         // 3D tilt
         d.addEventListener('mousemove', e => {
           const r = d.getBoundingClientRect();
