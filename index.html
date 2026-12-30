@@ -4,1397 +4,1333 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mouhamed N. D. Cisse: AI/ML Engineer</title>
+  <title>Mouhamed N. D. Cisse | AI &amp; Machine Learning Engineer</title>
+  <meta name="description" content="Portfolio of Mouhamed Nourou Dine Cisse, final-year AI & Applied Mathematics engineer (ENSIIE & M2IA, Université Paris-Saclay).">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700;900&family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap"
-    rel="stylesheet">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     *,
     *::before,
     *::after {
       box-sizing: border-box;
       margin: 0;
-      padding: 0
+      padding: 0;
     }
 
-    /* ── CSS VARIABLES (light / dark) ─────────────────────────────────────── */
     :root {
-      --bg: #ffffff;
-      --bg-alt: #f0f9ff;
-      --bg-hero: #fafcff;
-      --card: #ffffff;
-      --card2: #f8fafc;
-      --pri: #0ea5e9;
-      --pri-d: #0284c7;
-      --pri-l: #e0f2fe;
-      --pri-ll: #f0f9ff;
-      --acc: #06b6d4;
-      --txt: #07111f;
-      --txt2: #1e3a5f;
-      --mut: #64748b;
-      --mut2: #94a3b8;
-      --bdr: #dbeafe;
-      --bdr2: #e2e8f0;
-      --sh: 0 1px 4px rgba(0, 0, 0, .05), 0 6px 20px rgba(14, 165, 233, .07);
-      --sh-h: 0 4px 8px rgba(0, 0, 0, .06), 0 16px 40px rgba(14, 165, 233, .14);
-      --nn-a: 0.22;
-      --nn-line: 14, 165, 233;
-      --nn-node: 14, 165, 233;
-      --tag-bg: #ffffff;
-      --tag-bdr: #bae6fd;
-      --tag-hi-bg: #e0f2fe;
-      --tag-hi-col: #0284c7;
-      --fh: 'Archivo', sans-serif;
-      --fb: 'Space Grotesk', sans-serif;
-      --fm: 'DM Mono', monospace;
+      --bg: #F8F9FB;
+      --surface: #FFFFFF;
+      --surface-2: #F1F4F9;
+      --ink: #0F172A;
+      --ink-2: #334155;
+      --muted: #64748B;
+      --accent: #1D4ED8;
+      --accent-hover: #1E40AF;
+      --accent-soft: rgba(29, 78, 216, 0.08);
+      --accent-border: rgba(29, 78, 216, 0.22);
+      --signal: #059669;
+      --signal-soft: rgba(5, 150, 105, 0.10);
+      --amber: #B45309;
+      --amber-soft: rgba(245, 158, 11, 0.12);
+      --border: #E2E8F0;
+      --border-strong: #CBD5E1;
+      --nav-bg: rgba(248, 249, 251, 0.84);
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 30px -12px rgba(15, 23, 42, 0.10);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --container: 1180px;
     }
 
     [data-theme="dark"] {
-      --bg: #07111f;
-      --bg-alt: #0c1929;
-      --bg-hero: #07111f;
-      --card: #0e2038;
-      --card2: #0c1929;
-      --pri: #38bdf8;
-      --pri-d: #0ea5e9;
-      --pri-l: rgba(56, 189, 248, .12);
-      --pri-ll: rgba(56, 189, 248, .06);
-      --acc: #22d3ee;
-      --txt: #e8f4fd;
-      --txt2: #93c5d9;
-      --mut: #4a7fa0;
-      --mut2: #2d5a7a;
-      --bdr: #1a3350;
-      --bdr2: #1e3d5c;
-      --sh: 0 1px 4px rgba(0, 0, 0, .4), 0 6px 20px rgba(0, 0, 0, .3);
-      --sh-h: 0 4px 8px rgba(0, 0, 0, .5), 0 16px 40px rgba(56, 189, 248, .12);
-      --nn-a: 0.32;
-      --nn-line: 56, 189, 248;
-      --nn-node: 56, 189, 248;
-      --tag-bg: #0e2038;
-      --tag-bdr: #1a3a5c;
-      --tag-hi-bg: rgba(56, 189, 248, .12);
-      --tag-hi-col: #38bdf8;
+      --bg: #0B101B;
+      --surface: #111827;
+      --surface-2: #162033;
+      --ink: #F1F5F9;
+      --ink-2: #CBD5E1;
+      --muted: #94A3B8;
+      --accent: #60A5FA;
+      --accent-hover: #93C5FD;
+      --accent-soft: rgba(96, 165, 250, 0.12);
+      --accent-border: rgba(96, 165, 250, 0.28);
+      --signal: #34D399;
+      --signal-soft: rgba(52, 211, 153, 0.14);
+      --amber: #FBBF24;
+      --amber-soft: rgba(251, 191, 36, 0.14);
+      --border: #1E293B;
+      --border-strong: #334155;
+      --nav-bg: rgba(11, 16, 27, 0.84);
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 14px 36px -12px rgba(0, 0, 0, 0.5);
+    }
+
+    html,
+    body {
+      max-width: 100%;
+      overflow-x: hidden;
     }
 
     html {
-      scroll-behavior: smooth
+      scroll-behavior: smooth;
+      font-size: 16px;
     }
 
     body {
-      font-family: var(--fb);
+      font-family: var(--sans);
       background: var(--bg);
-      color: var(--txt);
+      color: var(--ink);
+      line-height: 1.65;
       overflow-x: hidden;
-      line-height: 1.6;
-      transition: background .4s, color .4s
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.25s ease, color 0.25s ease;
     }
 
-    ::-webkit-scrollbar {
-      width: 3px
+    a {
+      color: inherit;
     }
 
-    ::-webkit-scrollbar-track {
-      background: var(--bg-alt)
+    button {
+      font-family: inherit;
     }
 
-    ::-webkit-scrollbar-thumb {
-      background: var(--pri);
-      border-radius: 2px
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 6px;
     }
 
-    /* ── NAV ──────────────────────────────────────────────────────────────── */
-    #nav {
+    .container {
+      width: min(100%, var(--container));
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* ── NAVIGATION ──────────────────────────────────────────────────────── */
+    .site-nav {
       position: fixed;
       top: 0;
       left: 0;
       right: 0;
-      z-index: 300;
+      z-index: 100;
+      height: 68px;
+      background: var(--nav-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .site-nav.scrolled {
+      border-bottom-color: var(--border);
+    }
+
+    .nav-inner {
+      height: 100%;
       display: flex;
       align-items: center;
-      padding: 0 40px;
-      height: 62px;
-      transition: background .4s, backdrop-filter .4s, box-shadow .4s
+      justify-content: space-between;
+      gap: 20px;
     }
 
-    #nav.up {
-      background: rgba(255, 255, 255, 0);
-      backdrop-filter: blur(0)
-    }
-
-    #nav.scrolled {
-      background: rgba(var(--nav-bg), 0.88);
-      backdrop-filter: blur(20px);
-      box-shadow: 0 1px 0 var(--bdr)
-    }
-
-    [data-theme="light"] #nav.scrolled {
-      --nav-bg: 255, 255, 255
-    }
-
-    [data-theme="dark"] #nav.scrolled {
-      --nav-bg: 7, 17, 31
-    }
-
-    .nav-logo {
-      font-family: var(--fh);
-      font-weight: 900;
-      font-size: 1.08rem;
-      color: var(--txt);
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
       text-decoration: none;
-      letter-spacing: -.03em;
-      margin-right: auto
+      font-weight: 800;
+      font-size: 0.98rem;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      white-space: nowrap;
     }
 
-    .nav-logo b {
-      color: var(--pri)
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    [data-theme="dark"] .brand-mark {
+      color: #0B101B;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 0
+      gap: 4px;
     }
 
     .nav-links a {
-      font-size: .8rem;
-      font-weight: 500;
-      color: var(--mut);
       text-decoration: none;
-      padding: 6px 13px;
-      border-radius: 8px;
-      transition: all .2s;
-      cursor: pointer
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--muted);
+      padding: 8px 13px;
+      border-radius: var(--radius-sm);
+      transition: color 0.18s ease, background-color 0.18s ease;
     }
 
-    .nav-links a:hover {
-      color: var(--txt);
-      background: var(--pri-ll)
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--ink);
+      background: var(--surface-2);
     }
 
-    .nav-links a.on {
-      color: var(--pri)
+    .nav-links a.active {
+      color: var(--accent);
+      font-weight: 600;
     }
 
-    .nav-cta {
-      margin-left: 8px;
-      padding: 7px 18px !important;
-      background: var(--pri) !important;
-      color: #fff !important;
-      border-radius: 9px !important;
-      font-weight: 600 !important;
-      transition: all .2s !important
-    }
-
-    .nav-cta:hover {
-      background: var(--pri-d) !important;
-      box-shadow: 0 4px 14px rgba(14, 165, 233, .35) !important;
-      transform: translateY(-1px) !important
-    }
-
-    .theme-btn {
-      margin-left: 10px;
-      width: 36px;
-      height: 36px;
-      background: var(--card);
-      border: 1.5px solid var(--bdr2);
-      border-radius: 9px;
-      cursor: pointer;
+    .nav-actions {
       display: flex;
       align-items: center;
-      justify-content: center;
-      transition: all .25s;
-      flex-shrink: 0
+      gap: 8px;
     }
 
-    .language-btn {
-      margin-left: 10px;
-      min-width: 42px;
-      height: 36px;
-      padding: 0 9px;
-      background: var(--card);
-      border: 1.5px solid var(--bdr2);
-      border-radius: 9px;
-      color: var(--txt);
-      font: 600 .75rem var(--fm);
+    .icon-btn {
+      min-width: 40px;
+      height: 40px;
+      padding: 0 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
       cursor: pointer;
-      transition: all .25s;
-      flex-shrink: 0
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
     }
 
-    .language-btn:hover {
-      border-color: var(--pri);
-      background: var(--pri-ll);
-      color: var(--pri)
-    }
-
-    .theme-btn:hover {
-      border-color: var(--pri);
-      background: var(--pri-ll)
-    }
-
-    .theme-btn svg {
-      transition: opacity .3s, transform .3s
+    .icon-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
     }
 
     .icon-sun {
-      display: none
+      display: none;
     }
 
     .icon-moon {
-      display: block
+      display: block;
     }
 
     [data-theme="dark"] .icon-sun {
-      display: block
+      display: block;
     }
 
     [data-theme="dark"] .icon-moon {
-      display: none
+      display: none;
     }
 
-    /* ── HERO ─────────────────────────────────────────────────────────────── */
-    #hero {
-      position: relative;
-      min-height: 100vh;
+    .menu-btn {
+      display: none;
+    }
+
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      top: 68px;
+      left: 0;
+      right: 0;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px 20px;
+      flex-direction: column;
+      gap: 6px;
+      z-index: 99;
+      box-shadow: var(--shadow-md);
+    }
+
+    .mobile-drawer.open {
       display: flex;
-      align-items: center;
-      background: var(--bg-hero);
-      overflow: hidden
     }
 
-    /* Canvas fills the entire hero behind everything */
-    #neural-canvas {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      display: block;
-      pointer-events: none;
-      z-index: 0
+    .mobile-drawer a {
+      text-decoration: none;
+      padding: 11px 12px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      color: var(--ink-2);
     }
 
-    /* Subtle gradient so text stays readable over the network */
-    #hero::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      z-index: 1;
-      pointer-events: none;
-      background: radial-gradient(ellipse 70% 80% at 30% 50%, transparent 20%, rgba(var(--hero-fade), .18) 100%)
+    .mobile-drawer a:hover {
+      background: var(--surface-2);
+      color: var(--accent);
     }
 
-    [data-theme="light"] {
-      --hero-fade: 250, 252, 255
-    }
-
-    [data-theme="dark"] {
-      --hero-fade: 7, 17, 31
-    }
-
-    .hero-inner {
+    /* ── HERO ────────────────────────────────────────────────────────────── */
+    .hero {
+      padding: 124px 0 88px;
+      border-bottom: 1px solid var(--border);
       position: relative;
-      z-index: 2;
-      width: 100%;
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 0 40px
     }
 
-    .hero-text {
-      max-width: 580px
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+      gap: 56px;
+      align-items: center;
     }
 
-    .htag {
+    .hero-grid > *,
+    .about-grid > *,
+    .edu-awards-grid > *,
+    .contact-grid > * {
+      min-width: 0;
+    }
+
+    .status-pill {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      background: var(--pri-ll);
-      border: 1.5px solid var(--bdr);
-      border-radius: 100px;
-      padding: 5px 14px;
-      font-size: .75rem;
+      gap: 9px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
       font-weight: 600;
-      color: var(--pri-d);
-      letter-spacing: .07em;
-      text-transform: uppercase;
-      margin-bottom: 24px
+      color: var(--ink-2);
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+      max-width: 100%;
+      flex-wrap: wrap;
     }
 
-    .htag-dot {
-      width: 6px;
-      height: 6px;
-      background: #22c55e;
+    .status-dot {
+      width: 8px;
+      height: 8px;
       border-radius: 50%;
-      animation: blink 2s infinite
+      background: var(--signal);
+      box-shadow: 0 0 0 4px var(--signal-soft);
+      flex-shrink: 0;
     }
 
-    @keyframes blink {
-
-      0%,
-      100% {
-        opacity: 1
-      }
-
-      50% {
-        opacity: .25
-      }
-    }
-
-    .hero-name {
-      font-family: var(--fh);
-      font-size: clamp(3.2rem, 7vw, 6.2rem);
-      font-weight: 900;
-      line-height: .95;
-      letter-spacing: -.04em;
-      color: var(--txt);
-      margin-bottom: 20px
-    }
-
-    .hero-name .ln {
-      overflow: visible;
-      display: block
-    }
-
-    .hero-name .word {
-      display: inline-block
-    }
-
-    .hero-name .hi {
-      color: var(--pri)
+    .hero-title {
+      font-size: clamp(2.15rem, 5.2vw, 4.15rem);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+      color: var(--ink);
+      margin-bottom: 18px;
+      overflow-wrap: break-word;
     }
 
     .hero-role {
-      font-size: 1rem;
-      color: var(--mut);
-      margin-bottom: 10px;
-      font-weight: 400;
-      min-height: 1.5em
-    }
-
-    .hero-role strong {
-      color: var(--txt2);
-      font-weight: 600
+      font-family: var(--mono);
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 20px;
+      min-height: 1.6em;
+      transition: opacity 0.25s ease;
     }
 
     .hero-desc {
-      font-size: .95rem;
-      color: var(--mut);
-      max-width: 460px;
-      line-height: 1.78;
-      margin-bottom: 36px
+      font-size: 1.06rem;
+      color: var(--ink-2);
+      max-width: 56ch;
+      line-height: 1.72;
+      margin-bottom: 32px;
     }
 
-    .hero-btns {
+    .hero-actions {
       display: flex;
-      gap: 11px;
-      flex-wrap: wrap
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
     }
 
-    .btn-p {
-      padding: 12px 26px;
-      background: var(--pri);
-      color: #fff;
-      border: none;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: .88rem;
-      cursor: pointer;
-      text-decoration: none;
+    .btn-primary {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      transition: all .25s;
-      font-family: var(--fb);
-      box-shadow: 0 4px 14px rgba(14, 165, 233, .3)
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 22px;
+      border-radius: var(--radius-sm);
+      background: var(--accent);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid var(--accent);
+      transition: background-color 0.18s ease, transform 0.18s ease;
     }
 
-    .btn-p:hover {
-      background: var(--pri-d);
+    [data-theme="dark"] .btn-primary {
+      color: #0B101B;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
       transform: translateY(-1px);
-      box-shadow: 0 6px 20px rgba(14, 165, 233, .4)
     }
 
-    .btn-o {
-      padding: 11px 26px;
-      background: transparent;
-      color: var(--txt2);
-      border: 1.5px solid var(--bdr2);
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: .88rem;
-      cursor: pointer;
-      text-decoration: none;
+    .btn-secondary {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      transition: all .25s;
-      font-family: var(--fb)
-    }
-
-    .btn-o:hover {
-      border-color: var(--pri);
-      color: var(--pri);
-      background: var(--pri-ll)
-    }
-
-    /* Hero scroll hint */
-    .h-scroll {
-      position: absolute;
-      bottom: 28px;
-      left: 50%;
-      transform: translateX(-50%);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 5px;
-      font-size: .68rem;
-      font-weight: 500;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      color: var(--mut2);
-      animation: sb 2.2s ease-in-out infinite
-    }
-
-    @keyframes sb {
-
-      0%,
-      100% {
-        transform: translateX(-50%) translateY(0)
-      }
-
-      50% {
-        transform: translateX(-50%) translateY(6px)
-      }
-    }
-
-    .h-scroll-line {
-      width: 1px;
-      height: 28px;
-      background: linear-gradient(to bottom, var(--pri), transparent)
-    }
-
-    /* ── SECTIONS ─────────────────────────────────────────────────────────── */
-    .wrap {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 40px
-    }
-
-    .sec {
-      padding: 96px 0
-    }
-
-    .sec-alt {
-      background: var(--bg-alt)
-    }
-
-    .lbl {
-      font-size: .68rem;
-      font-weight: 700;
-      letter-spacing: .18em;
-      text-transform: uppercase;
-      color: var(--pri);
-      margin-bottom: 10px;
-      display: flex;
-      align-items: center;
-      gap: 10px
-    }
-
-    .lbl::before {
-      content: '';
-      width: 24px;
-      height: 2px;
-      background: var(--pri);
-      border-radius: 2px
-    }
-
-    .stitle {
-      font-family: var(--fh);
-      font-size: clamp(1.8rem, 3.5vw, 2.7rem);
-      font-weight: 800;
-      letter-spacing: -.03em;
-      line-height: 1.12;
-      color: var(--txt);
-      margin-bottom: 52px
-    }
-
-    .stitle span {
-      color: var(--pri)
-    }
-
-    /* ── ABOUT ────────────────────────────────────────────────────────────── */
-    .about-g {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 60px;
-      align-items: start
-    }
-
-    .at p {
-      font-size: .96rem;
-      color: var(--txt2);
-      line-height: 1.82;
-      margin-bottom: 18px
-    }
-
-    .at p strong {
-      color: var(--txt);
-      font-weight: 600
-    }
-
-    .at a {
-      color: var(--pri);
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 20px;
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      color: var(--ink);
       text-decoration: none;
-      font-weight: 500
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid var(--border-strong);
+      transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
     }
 
-    .at a:hover {
-      text-decoration: underline
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
     }
 
-    .stats {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px
-    }
-
-    .sc {
-      padding: 20px;
-      background: var(--card);
-      border: 1.5px solid var(--bdr);
-      border-radius: 14px;
-      box-shadow: var(--sh);
-      transition: all .3s;
-      cursor: default
-    }
-
-    .sc:hover {
-      border-color: var(--pri);
-      box-shadow: var(--sh-h);
-      transform: translateY(-2px)
-    }
-
-    .sn {
-      font-family: var(--fh);
-      font-size: 2.1rem;
-      font-weight: 900;
-      color: var(--pri);
-      line-height: 1;
-      margin-bottom: 3px
-    }
-
-    .sl {
-      font-size: .78rem;
-      color: var(--mut);
-      font-weight: 500;
-      line-height: 1.4
-    }
-
-    /* ── SKILLS ───────────────────────────────────────────────────────────── */
-    .skills-stage {
-      position: relative;
-      overflow: hidden
-    }
-
-    /* Floating skill labels on the hero neural-canvas */
-    #skill-cloud {
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      overflow: hidden;
-      z-index: 1
-    }
-
-    .fskill {
-      position: absolute;
-      font-family: var(--fm);
-      font-size: .75rem;
-      color: var(--pri);
-      opacity: 0;
-      pointer-events: none;
-      white-space: nowrap;
-      transition: opacity .6s ease, transform .6s ease;
-      background: var(--pri-ll);
-      padding: 4px 13px;
-      border-radius: 100px;
-      border: 1px solid var(--bdr);
-      backdrop-filter: blur(4px);
-    }
-
-    .skills-content {
-      position: relative;
-      z-index: 1
-    }
-
-    /* Skill ticker */
-    .skill-ticker {
+    .hero-quick-links {
       display: flex;
       align-items: center;
-      gap: 12px;
-      margin-bottom: 40px;
-      padding: 14px 18px;
-      background: var(--card);
-      border: 1.5px solid var(--bdr);
-      border-radius: 12px;
-      box-shadow: var(--sh)
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      color: var(--muted);
     }
 
-    .ticker-label {
-      font-family: var(--fm);
-      font-size: .75rem;
-      color: var(--mut);
-      white-space: nowrap
-    }
-
-    .ticker-val {
-      font-family: var(--fm);
-      font-size: .82rem;
+    .hero-quick-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
       font-weight: 500;
-      color: var(--pri);
-      min-height: 1.2em
+      color: var(--muted);
+      transition: color 0.18s ease;
     }
 
-    .ticker-cursor {
-      display: inline-block;
-      width: 2px;
-      height: .9em;
-      background: var(--pri);
-      margin-left: 2px;
-      animation: blink .8s step-end infinite;
-      vertical-align: middle
+    .hero-quick-links a:hover {
+      color: var(--accent);
     }
 
-    .skill-cats {
+    /* Signature Visual: Interactive 3D Mathematical Surface Viewport */
+    .surface-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
       display: flex;
       flex-direction: column;
-      gap: 28px
     }
 
-    .sg h3 {
-      font-size: .67rem;
-      font-weight: 700;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-      color: var(--mut);
-      margin-bottom: 11px
-    }
-
-    .tags {
+    .surface-header {
       display: flex;
-      flex-wrap: wrap;
-      gap: 8px
-    }
-
-    .tag {
-      padding: 6px 14px;
-      background: var(--tag-bg);
-      border: 1.5px solid var(--bdr2);
-      border-radius: 8px;
-      font-size: .82rem;
-      font-weight: 500;
-      color: var(--txt2);
-      transition: all .22s;
-      cursor: default;
-      animation: tagfloat 4s ease-in-out infinite
-    }
-
-    .tag:hover {
-      border-color: var(--pri);
-      color: var(--pri);
-      background: var(--pri-ll);
-      transform: translateY(-2px)
-    }
-
-    .tag.hi {
-      background: var(--tag-hi-bg);
-      border-color: var(--bdr);
-      color: var(--tag-hi-col);
-      font-weight: 600
-    }
-
-    /* staggered float animation */
-    .tag:nth-child(3n+1) {
-      animation-duration: 3.8s;
-      animation-delay: -.3s
-    }
-
-    .tag:nth-child(3n+2) {
-      animation-duration: 4.5s;
-      animation-delay: -1.2s
-    }
-
-    .tag:nth-child(3n) {
-      animation-duration: 3.2s;
-      animation-delay: -2.1s
-    }
-
-    @keyframes tagfloat {
-
-      0%,
-      100% {
-        transform: translateY(0)
-      }
-
-      50% {
-        transform: translateY(-4px)
-      }
-    }
-
-    /* ── TIMELINE ─────────────────────────────────────────────────────────── */
-    .tl {
-      padding-left: 28px;
-      position: relative
-    }
-
-    .tl::before {
-      content: '';
-      position: absolute;
-      left: 0;
-      top: 8px;
-      bottom: 20px;
-      width: 1.5px;
-      background: linear-gradient(to bottom, var(--pri), transparent)
-    }
-
-    .tli {
-      position: relative;
-      margin-bottom: 32px
-    }
-
-    .tli:last-child {
-      margin-bottom: 0
-    }
-
-    .tli-dot {
-      position: absolute;
-      left: -34px;
-      top: 7px;
-      width: 12px;
-      height: 12px;
-      background: var(--pri);
-      border-radius: 50%;
-      border: 2px solid var(--bg);
-      box-shadow: 0 0 0 3px var(--pri-ll)
-    }
-
-    .tlc {
-      padding: 22px 26px;
-      background: var(--card);
-      border: 1.5px solid var(--bdr);
-      border-radius: 16px;
-      box-shadow: var(--sh);
-      transition: all .3s
-    }
-
-    .tlc:hover {
-      border-color: var(--pri);
-      box-shadow: var(--sh-h)
-    }
-
-    .tlh {
-      display: flex;
+      align-items: center;
       justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
-      margin-bottom: 2px;
-      flex-wrap: wrap
-    }
-
-    .tlt {
-      font-family: var(--fh);
-      font-size: 1.03rem;
-      font-weight: 700;
-      color: var(--txt)
-    }
-
-    .tld {
-      font-size: .74rem;
-      font-weight: 600;
-      color: var(--pri);
-      background: var(--pri-ll);
-      padding: 3px 11px;
-      border-radius: 100px;
-      white-space: nowrap
-    }
-
-    .tls {
-      font-size: .86rem;
-      color: var(--pri-d);
-      font-weight: 500;
-      margin-bottom: 13px
-    }
-
-    .tlul {
-      list-style: none;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 5px
-    }
-
-    .tlul li {
-      font-size: .86rem;
-      color: var(--txt2);
-      line-height: 1.65;
-      padding-left: 15px;
-      position: relative
-    }
-
-    .tlul li::before {
-      content: '→';
-      position: absolute;
-      left: 0;
-      color: var(--pri);
-      font-size: .74rem;
-      top: 3px
-    }
-
-    .tlul li strong {
-      color: var(--txt);
-      font-weight: 600
-    }
-
-    /* ── PROJECTS ─────────────────────────────────────────────────────────── */
-    .fbar {
-      display: flex;
-      gap: 7px;
-      flex-wrap: wrap;
-      margin-bottom: 28px
-    }
-
-    .fb {
-      padding: 6px 15px;
-      background: var(--card);
-      border: 1.5px solid var(--bdr2);
-      border-radius: 8px;
-      font-size: .79rem;
-      font-weight: 500;
-      color: var(--mut);
-      cursor: pointer;
-      transition: all .2s;
-      font-family: var(--fb)
-    }
-
-    .fb:hover {
-      border-color: var(--pri);
-      color: var(--pri);
-      background: var(--pri-ll)
-    }
-
-    .fb.on {
-      background: var(--pri);
-      border-color: var(--pri);
-      color: #fff
-    }
-
-    .pgrid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(318px, 1fr));
-      gap: 18px
-    }
-
-    .pc {
-      background: var(--card);
-      border: 1.5px solid var(--bdr2);
-      border-radius: 16px;
-      padding: 22px;
-      box-shadow: var(--sh);
-      position: relative;
-      overflow: hidden;
-      transition: border-color .25s, box-shadow .25s
-    }
-
-    /* animated top line on hover */
-    .pc::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 2.5px;
-      background: linear-gradient(90deg, var(--pri), var(--acc));
-      transform: scaleX(0);
-      transform-origin: left;
-      transition: transform .35s ease
-    }
-
-    .pc:hover {
-      border-color: var(--pri);
-      box-shadow: var(--sh-h)
-    }
-
-    .pc:hover::before {
-      transform: scaleX(1)
-    }
-
-    .pc.feat {
-      border-color: rgba(251, 191, 36, .4)
-    }
-
-    .pc.feat::before {
-      background: linear-gradient(90deg, #f59e0b, #fb923c)
-    }
-
-    .pc.feat:hover {
-      border-color: #f59e0b;
-      box-shadow: 0 4px 8px rgba(0, 0, 0, .06), 0 16px 40px rgba(245, 158, 11, .12)
-    }
-
-    /* 3D tilt managed by JS */
-    .fbadge {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      font-size: .67rem;
-      font-weight: 700;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      color: #b45309;
-      margin-bottom: 11px
-    }
-
-    .obadge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: .67rem;
-      font-weight: 700;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      color: #15803d;
-      margin-bottom: 11px
-    }
-
-    [data-theme="dark"] .obadge {
-      color: #4ade80
-    }
-
-    .obadge-dot {
-      width: 6px;
-      height: 6px;
-      background: #22c55e;
-      border-radius: 50%;
-      animation: blink 2s infinite
-    }
-
-    .pcat {
-      font-size: .68rem;
-      font-weight: 700;
-      letter-spacing: .1em;
-      text-transform: uppercase;
-      color: var(--pri);
-      margin-bottom: 8px
-    }
-
-    .ptitle {
-      font-family: var(--fh);
-      font-size: 1.03rem;
-      font-weight: 700;
-      color: var(--txt);
-      line-height: 1.3;
-      margin-bottom: 5px
-    }
-
-    .pdate {
-      font-size: .73rem;
-      color: var(--mut);
-      margin-bottom: 10px;
-      font-family: var(--fm)
-    }
-
-    .pdesc {
-      font-size: .845rem;
-      color: var(--txt2);
-      line-height: 1.7;
-      margin-bottom: 14px
-    }
-
-    .ptags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 14px
-    }
-
-    .ptag {
-      padding: 3px 10px;
-      background: var(--pri-ll);
-      border: 1px solid var(--bdr);
-      border-radius: 6px;
-      font-size: .71rem;
-      font-weight: 500;
-      color: var(--pri-d)
-    }
-
-    .plinks {
-      display: flex;
       gap: 8px;
       flex-wrap: wrap;
-      margin-top: 14px;
-      padding-top: 12px;
-      border-top: 1px solid var(--bdr2)
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-2);
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--muted);
     }
 
-    .plink {
+    .surface-header strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .surface-canvas-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: radial-gradient(circle at 50% 45%, var(--accent-soft) 0%, transparent 72%);
+    }
+
+    #math-surface {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .surface-footer {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .sf-item {
+      padding: 12px 14px;
+      border-right: 1px solid var(--border);
+    }
+
+    .sf-item:last-child {
+      border-right: none;
+    }
+
+    .sf-val {
+      font-family: var(--mono);
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .sf-lbl {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-top: 1px;
+    }
+
+    /* ── SECTIONS ────────────────────────────────────────────────────────── */
+    .section {
+      padding: 88px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-alt {
+      background: var(--surface);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 44px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      color: var(--ink);
+    }
+
+    .section-sub {
+      font-size: 0.95rem;
+      color: var(--muted);
+      max-width: 52ch;
+      margin-top: 8px;
+    }
+
+    /* ── ABOUT & METRICS ─────────────────────────────────────────────────── */
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+      gap: 56px;
+      align-items: start;
+    }
+
+    .about-prose p {
+      font-size: 1rem;
+      color: var(--ink-2);
+      line-height: 1.8;
+      margin-bottom: 18px;
+      max-width: 66ch;
+    }
+
+    .about-prose p:last-child {
+      margin-bottom: 0;
+    }
+
+    .about-prose strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .about-prose a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .about-prose a:hover {
+      text-decoration: underline;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      overflow: hidden;
+    }
+
+    .metric-cell {
+      padding: 24px 22px;
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .metric-cell:nth-child(2n) {
+      border-right: none;
+    }
+
+    .metric-cell:nth-last-child(-n+2) {
+      border-bottom: none;
+    }
+
+    .metric-num {
+      font-family: var(--mono);
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--accent);
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .metric-lbl {
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    /* ── SKILLS MATRIX ───────────────────────────────────────────────────── */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .skill-group {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px 24px;
+    }
+
+    .skill-group h3 {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 14px;
+      letter-spacing: -0.01em;
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      padding: 5px 12px;
+      border-radius: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--ink-2);
+    }
+
+    .chip.core {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* ── EXPERIENCE ──────────────────────────────────────────────────────── */
+    .exp-list {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--border);
+    }
+
+    .exp-row {
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      gap: 36px;
+      padding: 32px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .exp-meta-date {
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .exp-meta-org {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .exp-meta-loc {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .exp-role {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+
+    .exp-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .exp-bullets li {
+      font-size: 0.92rem;
+      color: var(--ink-2);
+      line-height: 1.7;
+      padding-left: 16px;
+      position: relative;
+      max-width: 72ch;
+    }
+
+    .exp-bullets li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .exp-bullets strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* ── PROJECTS ────────────────────────────────────────────────────────── */
+    .project-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .search-box {
+      position: relative;
+      width: min(100%, 360px);
+    }
+
+    .search-box svg {
+      position: absolute;
+      left: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 42px;
+      padding: 0 14px 0 38px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 0.88rem;
+      transition: border-color 0.18s ease;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .results-count {
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      min-height: 36px;
+      padding: 6px 13px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink-2);
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      font-size: .75rem;
+      transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
       font-weight: 600;
-      padding: 5px 12px;
-      border-radius: 8px;
-      border: 1px solid var(--bdr2);
-      background: var(--card2);
-      color: var(--txt2);
-      text-decoration: none;
-      transition: all .2s;
-      cursor: pointer
     }
 
-    .plink:hover {
-      border-color: var(--pri);
-      color: var(--pri);
-      background: var(--pri-ll);
-      transform: translateY(-1px);
-      box-shadow: 0 2px 8px rgba(14, 165, 233, .18)
+    [data-theme="dark"] .filter-btn.active {
+      color: #0B101B;
     }
 
-    .plink.btn-rep {
-      border-color: rgba(14, 165, 233, .3);
-      color: var(--pri-d);
-      background: var(--pri-ll)
+    .filter-count {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      opacity: 0.78;
     }
 
-    .plink.btn-rep:hover {
-      border-color: var(--pri-d);
-      background: var(--pri-l)
-    }
-
-    .plink.btn-pres {
-      border-color: rgba(168, 85, 247, .3);
-      color: #9333ea;
-      background: rgba(168, 85, 247, .08)
-    }
-
-    [data-theme="dark"] .plink.btn-pres {
-      color: #c084fc;
-      background: rgba(168, 85, 247, .14)
-    }
-
-    .plink.btn-pres:hover {
-      border-color: #a855f7;
-      background: rgba(168, 85, 247, .22)
-    }
-
-    /* ── ACHIEVEMENTS ─────────────────────────────────────────────────────── */
-    .ag {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(272px, 1fr));
-      gap: 16px
-    }
-
-    .ac {
-      background: var(--card);
-      border: 1.5px solid var(--bdr2);
-      border-radius: 16px;
-      padding: 22px;
-      box-shadow: var(--sh);
-      transition: all .3s;
-      cursor: default
-    }
-
-    .ac:hover {
-      border-color: #fbbf24;
-      box-shadow: 0 4px 8px rgba(0, 0, 0, .06), 0 16px 40px rgba(245, 158, 11, .12);
-      transform: translateY(-3px)
-    }
-
-    .ai {
-      width: 42px;
-      height: 42px;
-      background: #fef3c7;
-      border-radius: 11px;
+    .projects-group-label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 8px 0 16px;
       display: flex;
       align-items: center;
-      justify-content: center;
-      margin-bottom: 13px
+      gap: 10px;
     }
 
-    .att {
-      font-family: var(--fh);
-      font-size: .97rem;
-      font-weight: 700;
-      color: var(--txt);
-      margin-bottom: 6px;
-      line-height: 1.4
+    .projects-group-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
     }
 
-    .adc {
-      font-size: .83rem;
-      color: var(--txt2);
-      line-height: 1.65
+    .featured-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-bottom: 36px;
     }
 
-    /* ── EDUCATION ────────────────────────────────────────────────────────── */
-    .eg {
+    .archive-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .project-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
       display: flex;
       flex-direction: column;
-      gap: 14px
+      transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .ec {
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 22px;
-      padding: 20px 24px;
-      background: var(--card);
-      border: 1.5px solid var(--bdr);
-      border-radius: 16px;
-      box-shadow: var(--sh);
-      transition: all .25s;
-      cursor: default;
-      align-items: start
+    .project-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
     }
 
-    .ec:hover {
-      border-color: var(--pri);
-      box-shadow: var(--sh-h)
+    .project-card.is-featured {
+      background: var(--surface);
+      border-color: var(--accent-border);
+      box-shadow: var(--shadow-sm);
     }
 
-    .eyr {
-      font-family: var(--fm);
-      font-size: .72rem;
-      font-weight: 500;
-      color: var(--pri);
-      background: var(--pri-ll);
-      padding: 5px 11px;
-      border-radius: 7px;
-      white-space: nowrap;
-      text-align: center;
-      line-height: 1.5;
-      border: 1px solid var(--bdr)
+    .project-card.is-featured:hover {
+      border-color: var(--accent);
     }
 
-    .esc {
-      font-family: var(--fh);
-      font-size: 1rem;
+    .project-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .project-cat {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .project-meta-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .project-date {
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .badge-ongoing {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--signal-soft);
+      color: var(--signal);
+      font-size: 0.71rem;
+      font-weight: 600;
+    }
+
+    .badge-ongoing-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--signal);
+    }
+
+    .badge-featured {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--amber-soft);
+      color: var(--amber);
+      font-size: 0.71rem;
+      font-weight: 600;
+    }
+
+    .project-title {
+      font-size: 1.06rem;
       font-weight: 700;
-      color: var(--txt);
-      margin-bottom: 2px
+      line-height: 1.32;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 10px;
     }
 
-    .edg {
-      font-size: .86rem;
-      color: var(--pri-d);
+    .project-card.is-featured .project-title {
+      font-size: 1.15rem;
+    }
+
+    .project-desc {
+      font-size: 0.875rem;
+      color: var(--ink-2);
+      line-height: 1.68;
+      margin-bottom: 16px;
+      flex: 1;
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .project-tag {
+      font-family: var(--mono);
+      font-size: 0.71rem;
+      padding: 3px 8px;
+      border-radius: 5px;
+      background: var(--surface-2);
+      color: var(--ink-2);
+      border: 1px solid var(--border);
+    }
+
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .p-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-2);
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 600;
+      transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+    }
+
+    .p-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .p-link.p-demo {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent);
+    }
+
+    .empty-state {
+      padding: 40px 24px;
+      text-align: center;
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* ── EDUCATION & RECOGNITION ─────────────────────────────────────────── */
+    .edu-awards-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+      gap: 48px;
+      align-items: start;
+    }
+
+    .edu-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .edu-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px 24px;
+    }
+
+    .edu-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+
+    .edu-school {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .edu-year {
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      color: var(--accent);
       font-weight: 500;
-      margin-bottom: 7px
     }
 
-    .edd {
-      font-size: .845rem;
-      color: var(--txt2);
-      line-height: 1.7
+    .edu-degree {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink-2);
+      margin-bottom: 8px;
     }
 
-    /* ── CONTACT ──────────────────────────────────────────────────────────── */
-    .cg {
+    .edu-details {
+      font-size: 0.855rem;
+      color: var(--muted);
+      line-height: 1.68;
+    }
+
+    .awards-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .award-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+    }
+
+    .award-title {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+      line-height: 1.38;
+    }
+
+    .award-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.62;
+    }
+
+    /* ── CONTACT ─────────────────────────────────────────────────────────── */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 48px;
+      align-items: start;
+    }
+
+    .contact-lead {
+      font-size: 1rem;
+      color: var(--ink-2);
+      line-height: 1.75;
+      margin-bottom: 24px;
+      max-width: 56ch;
+    }
+
+    .contact-lead strong {
+      color: var(--ink);
+    }
+
+    .contact-links {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 52px;
-      align-items: start
+      gap: 12px;
     }
 
-    .ci p {
-      font-size: .95rem;
-      color: var(--txt2);
-      line-height: 1.8;
-      margin-bottom: 26px
-    }
-
-    .ci p strong {
-      color: var(--txt)
-    }
-
-    .clinks {
-      display: flex;
-      flex-direction: column;
-      gap: 9px
-    }
-
-    .clink {
+    .contact-item {
       display: flex;
       align-items: center;
-      gap: 13px;
-      padding: 12px 15px;
-      background: var(--card);
-      border: 1.5px solid var(--bdr);
-      border-radius: 12px;
-      text-decoration: none;
-      color: inherit;
-      transition: all .25s;
-      cursor: pointer
-    }
-
-    .clink:hover {
-      border-color: var(--pri);
-      box-shadow: var(--sh-h);
-      transform: translateX(3px)
-    }
-
-    .cico {
-      width: 34px;
-      height: 34px;
-      background: var(--pri-ll);
-      border-radius: 9px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0
-    }
-
-    .clb {
-      font-size: .71rem;
-      color: var(--mut)
-    }
-
-    .cv {
-      font-size: .86rem;
-      font-weight: 600;
-      color: var(--txt)
-    }
-
-    .id-card {
-      background: linear-gradient(145deg, var(--pri-ll), var(--card));
-      border: 1.5px solid var(--bdr);
-      border-radius: 22px;
-      padding: 32px;
-      text-align: center;
-      box-shadow: var(--sh)
-    }
-
-    .id-m {
-      font-family: var(--fh);
-      font-size: 3rem;
-      font-weight: 900;
-      color: var(--txt);
-      line-height: 1;
-      margin-bottom: 4px;
-      letter-spacing: -.04em
-    }
-
-    .id-m b {
-      color: var(--pri)
-    }
-
-    .id-city {
-      font-size: .83rem;
-      color: var(--mut);
-      margin-bottom: 18px
-    }
-
-    .id-chips {
-      display: flex;
-      gap: 6px;
-      justify-content: center;
-      flex-wrap: wrap;
-      padding-top: 18px;
-      border-top: 1.5px solid var(--bdr)
-    }
-
-    .lchip {
-      padding: 3px 11px;
-      background: var(--card);
-      border: 1px solid var(--bdr);
-      border-radius: 100px;
-      font-size: .73rem;
-      color: var(--pri-d);
-      font-weight: 600
-    }
-
-    /* ── FOOTER ───────────────────────────────────────────────────────────── */
-    footer {
-      border-top: 1px solid var(--bdr);
-      padding: 28px 40px;
-      text-align: center;
-      color: var(--mut);
-      font-size: .8rem
-    }
-
-    footer b {
-      color: var(--pri)
-    }
-
-    /* ── DIVIDERS between sections ────────────────────────────────────────── */
-    .clip-div {
-      height: 60px;
-      background: var(--bg-alt);
-      clip-path: polygon(0 0, 100% 40px, 100% 100%, 0 100%);
-      margin-top: -1px
-    }
-
-    .clip-div-r {
-      height: 60px;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
       background: var(--bg);
-      clip-path: polygon(0 40px, 100% 0, 100% 100%, 0 100%);
-      margin-top: -1px
+      text-decoration: none;
+      transition: border-color 0.18s ease, background-color 0.18s ease;
+      min-width: 0;
     }
 
-    /* ── RESPONSIVE ───────────────────────────────────────────────────────── */
-    @media(max-width:960px) {
-      .hero-inner {
-        padding: 90px 24px 60px
-      }
+    .contact-item:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
 
-      .about-g,
-      .cg {
+    .contact-ico {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-meta {
+      min-width: 0;
+    }
+
+    .contact-lbl {
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .contact-val {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--ink);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .profile-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+    }
+
+    .profile-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .profile-monogram {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      color: var(--ink);
+    }
+
+    .profile-monogram span {
+      color: var(--accent);
+    }
+
+    .profile-loc {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .lang-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .lang-pill {
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-2);
+    }
+
+    /* ── FOOTER ──────────────────────────────────────────────────────────── */
+    footer {
+      padding: 28px 0;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    footer strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* ── CLEAN SECTIONS (no hidden-opacity scroll traps) ─────────────────── */
+    .reveal {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ── RESPONSIVE ──────────────────────────────────────────────────────── */
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .about-grid,
+      .edu-awards-grid,
+      .contact-grid {
         grid-template-columns: 1fr;
-        gap: 36px
+        gap: 36px;
       }
 
-      #nav {
-        padding: 0 20px
+      .archive-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
-      .wrap {
-        padding: 0 20px
-      }
-
-      .nav-links a:not(.nav-cta) {
-        display: none
+      .exp-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
       }
     }
 
-    @media(max-width:600px) {
-      .sec {
-        padding: 72px 0
+    @media (max-width: 760px) {
+      .container {
+        padding: 0 18px;
       }
 
-      .pgrid {
-        grid-template-columns: 1fr
+      .brand {
+        font-size: 0.9rem;
+        gap: 8px;
       }
 
-      .stats {
-        grid-template-columns: 1fr 1fr
+      .nav-actions {
+        gap: 6px;
       }
 
-      .ec {
-        grid-template-columns: 1fr
+      .nav-links {
+        display: none;
+      }
+
+      .menu-btn {
+        display: inline-flex;
+      }
+
+      .hero {
+        padding: 104px 0 64px;
+      }
+
+      .section {
+        padding: 64px 0;
+      }
+
+      .skills-grid,
+      .featured-grid,
+      .archive-grid,
+      .contact-links {
+        grid-template-columns: 1fr;
       }
     }
 
-    @media(prefers-reduced-motion:reduce) {
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+
       * {
-        animation-duration: .01ms !important;
-        transition-duration: .01ms !important
-      }
-
-      .tag {
-        animation: none !important
+        transition-duration: 0.01ms !important;
       }
     }
   </style>
@@ -1402,367 +1338,466 @@
 
 <body>
 
-  <!-- ── NAV ──────────────────────────────────────────────────────────────── -->
-  <nav id="nav" class="up">
-    <a href="#" class="nav-logo">MND<b>.</b>CISSE</a>
-    <div class="nav-links">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#education">Education</a>
-      <a href="#contact" class="nav-cta">Contact</a>
-    </div>
-    <button class="language-btn" id="language-btn" type="button" aria-label="Switch language to French">FR</button>
-    <button class="theme-btn" id="theme-btn" aria-label="Toggle theme">
-      <!-- Moon (shown in light mode) -->
-      <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-        stroke-width="2">
-        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-      </svg>
-      <!-- Sun (shown in dark mode) -->
-      <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-        stroke-width="2">
-        <circle cx="12" cy="12" r="5" />
-        <line x1="12" y1="1" x2="12" y2="3" />
-        <line x1="12" y1="21" x2="12" y2="23" />
-        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
-        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
-        <line x1="1" y1="12" x2="3" y2="12" />
-        <line x1="21" y1="12" x2="23" y2="12" />
-        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
-        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
-      </svg>
-    </button>
-  </nav>
-
-  <!-- ── HERO ─────────────────────────────────────────────────────────────── -->
-  <section id="hero">
-    <!-- 3D neural canvas — full-screen behind all content -->
-    <canvas id="neural-canvas"></canvas>
-    <!-- Floating skill labels on the graph -->
-    <div id="skill-cloud"></div>
-    <div class="hero-inner">
-      <div class="hero-text">
-        <div class="htag" id="h-tag"><span class="htag-dot"></span>Seeking a 6-month end-of-studies internship · March 2027</div>
-        <h1 class="hero-name" id="h-name">
-          <span class="ln"><span class="word">MOUHAMED</span></span>
-          <span class="ln"><span class="word hi">NOUROU DINE</span></span>
-          <span class="ln"><span class="word">CISSE</span></span>
-        </h1>
-        <p class="hero-role" id="h-role"></p>
-        <p class="hero-desc" id="h-desc">Final-year AI &amp; Applied Mathematics engineer (ENSIIE &amp; M2IA, Université Paris-Saclay). Building production multi-agent systems, multimodal vision-language retrieval, quantitative ML, and RL from first principles.</p>
-        <div class="hero-btns" id="h-btns">
-          <a href="#projects" class="btn-p">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-              <rect x="3" y="3" width="7" height="7" rx="1" />
-              <rect x="14" y="3" width="7" height="7" rx="1" />
-              <rect x="14" y="14" width="7" height="7" rx="1" />
-              <rect x="3" y="14" width="7" height="7" rx="1" />
-            </svg>
-            View Projects
-          </a>
-          
-          <a href="https://raw.githubusercontent.com/nourou-dine-cisse/Portfolio-Website/main/Resume_AI_ML_Data_Science.pdf"
-            class="btn-o"
-            download="Resume_AI_ML_Data_Science.pdf">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2.5">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-              <polyline points="7 10 12 15 17 10" />
-              <line x1="12" y1="15" x2="12" y2="3" />
-            </svg>
-            Download CV
-          </a>
-
-        </div>
+  <!-- Navigation -->
+  <header class="site-nav" id="site-nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">MC</span>
+        <span>Mouhamed N. D. Cisse</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="language-btn" type="button" aria-label="Switch language to French">FR</button>
+        <button class="icon-btn" id="theme-btn" type="button" aria-label="Toggle theme">
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="17" x2="21" y2="17" />
+          </svg>
+        </button>
       </div>
     </div>
-    <div class="h-scroll">
-      <div class="h-scroll-line"></div>Scroll
-    </div>
-  </section>
+  </header>
 
-  <!-- ── ABOUT ─────────────────────────────────────────────────────────────── -->
-  <section class="sec" id="about">
-    <div class="wrap">
-      <div class="lbl">About Me</div>
-      <h2 class="stitle">Crafting Intelligence,<br><span>One Model at a Time</span></h2>
-      <div class="about-g">
-        <div class="at">
-          <p>I'm <strong>Mouhamed Nourou Dine Cisse</strong>, a final-year Applied Mathematics &amp; Computer Science engineering student pursuing the <strong>ENSIIE–M2IA double degree at Université Paris-Saclay</strong>, following an academic exchange at <strong>McMaster University (Canada)</strong>.</p>
-          <p>I bridge mathematical rigor and production AI engineering: from enterprise multi-agent RAG platforms (<strong>Publicis Groupe / Prodigious France</strong>) and fullstack AI apps (<strong>EasyPly</strong>) to vision-language retrieval (<strong>ColPali</strong>), neural delta hedging on options surfaces, and reinforcement learning from scratch.</p>
-          <p>Ranked 1st in Data Analysis at ENSIIE and co-founder of <strong>ETLia</strong> (1st Prize, <strong>France's largest Engineering School Entrepreneurship Challenge 2025</strong>), I am now seeking a <strong>6-month end-of-studies AI / ML internship starting March 2027</strong>.</p>
-          <p><a href="mailto:mouhamed.nouroudine.cisse@gmail.com">mouhamed.nouroudine.cisse@gmail.com</a> · Paris,
-            France</p>
-        </div>
-        <div class="stats">
-          <div class="sc">
-            <div class="sn" data-to="24">0</div>
-            <div class="sl">Major ML Projects</div>
-          </div>
-          <div class="sc">
-            <div class="sn" data-to="1" data-sfx="st">0</div>
-            <div class="sl">Class Rank · Data Analysis</div>
-          </div>
-          <div class="sc">
-            <div class="sn" data-to="4">0</div>
-            <div class="sl">Languages Spoken</div>
-          </div>
-          <div class="sc">
-            <div class="sn" data-to="2025">0</div>
-            <div class="sl">Entrepreneurship Win</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <div class="mobile-drawer" id="mobile-drawer">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
 
-  <!-- ── SKILLS ────────────────────────────────────────────────────────────── -->
-  <section class="sec sec-alt skills-stage" id="skills">
-    <div class="wrap skills-content">
-      <div class="lbl">Tech Stack</div>
-      <h2 class="stitle">Tools & <span>Technologies</span></h2>
-      <!-- ticker -->
-      <div class="skill-ticker">
-        <span class="ticker-label">Currently working with</span>
-        <span class="ticker-val" id="ticker-val"></span><span class="ticker-cursor"></span>
-      </div>
-      <div class="skill-cats">
-        <div class="sg">
-          <h3>AI · Machine Learning</h3>
-          <div class="tags">
-            <span class="tag hi">Deep Learning</span><span class="tag hi">Reinforcement Learning</span><span
-              class="tag hi">Computer Vision</span><span class="tag hi">Vision-Language Models</span><span
-              class="tag hi">NLP</span><span class="tag hi">Graph Neural
-              Networks</span><span class="tag">LLMs</span><span class="tag">Multi-Task Learning</span><span
-              class="tag">Generative AI</span><span class="tag">Transformers</span><span class="tag">Fine-tuning</span><span
-              class="tag">Model Deployment</span>
-          </div>
-        </div>
-        <div class="sg">
-          <h3>Frameworks</h3>
-          <div class="tags">
-            <span class="tag hi">PyTorch</span><span class="tag hi">PyTorch Geometric</span><span
-              class="tag hi">Gymnasium</span><span class="tag">TensorFlow</span><span class="tag">Keras</span><span
-              class="tag hi">Scikit-Learn</span><span class="tag">HuggingFace</span><span class="tag">FAISS</span><span
-              class="tag">Statsmodels</span>
-          </div>
-        </div>
-        <div class="sg">
-          <h3>Languages</h3>
-          <div class="tags">
-            <span class="tag hi">Python</span><span class="tag">C++</span><span class="tag">R</span><span
-              class="tag">SQL</span><span class="tag">C</span><span class="tag">Java</span><span
-              class="tag">JavaScript</span><span class="tag">Bash</span>
-          </div>
-        </div>
-        <div class="sg">
-          <h3>Data · Infrastructure</h3>
-          <div class="tags">
-            <span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Matplotlib</span><span
-              class="tag">Plotly</span><span class="tag">ETL</span><span class="tag">Git</span><span
-              class="tag">Docker</span><span class="tag">Linux</span><span class="tag hi">FastAPI</span><span
-              class="tag">Streamlit</span><span class="tag">Oracle Cloud</span><span class="tag">n8n</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── EXPERIENCE ────────────────────────────────────────────────────────── -->
-  <section class="sec" id="experience">
-    <div class="wrap">
-      <div class="lbl">Career</div>
-      <h2 class="stitle">Professional <span>Experience</span></h2>
-      <div class="tl">
-        <div class="tli">
-          <div class="tli-dot"></div>
-          <div class="tlc">
-            <div class="tlh">
-              <div class="tlt">AI & Data Engineering Intern</div>
-              <div class="tld">May 11 – Jul 17, 2026</div>
-            </div>
-            <div class="tls">Prodigious France · Publicis Groupe · Paris</div>
-            <ul class="tlul">
-              <li><strong>AI Platform Development:</strong> Designed and developed Spielberg, an operational data centralization platform for Prodigious France.</li>
-              <li><strong>Multi-Agent AI & RAG:</strong> Built LangGraph supervisor-worker agents and a retrieval-augmented generation pipeline for internal business data.</li>
-              <li><strong>Backend Engineering:</strong> Delivered production-oriented FastAPI services and PostgreSQL integrations, documented in a 54-page engineering thesis.</li>
-            </ul>
-          </div>
-        </div>
-        <div class="tli">
-          <div class="tli-dot"></div>
-          <div class="tlc">
-            <div class="tlh">
-              <div class="tlt">Machine Learning Intern</div>
-              <div class="tld">May – Aug 2025</div>
-            </div>
-            <div class="tls">Bangath Systems & Gainde 2k · Paris / Dakar</div>
-            <ul class="tlul">
-              <li><strong>ML Modeling:</strong> Predictive suite for Port of Dakar (110,260 records): Random Forest
-                (F1=0.96) for irregularity detection, SARIMA (MAE=0.67) for dossier traffic forecasting.</li>
-              <li><strong>Data Engineering:</strong> Secure Oracle Cloud pipeline with SQL/PLSQL across 136 variables,
-                managing a 12% missing value rate.</li>
-              <li><strong>Deployment:</strong> Real-time FastAPI inference microservices integrated with Oracle APEX
-                dashboards for live business intelligence.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── PROJECTS ──────────────────────────────────────────────────────────── -->
-  <section class="sec sec-alt" id="projects">
-    <div class="wrap">
-      <div class="lbl">Work</div>
-      <h2 class="stitle">Featured <span>Projects</span></h2>
-      <div class="fbar" id="fbar"></div>
-      <div class="pgrid" id="pgrid"></div>
-    </div>
-  </section>
-
-  <!-- ── ACHIEVEMENTS ──────────────────────────────────────────────────────── -->
-  <section class="sec" id="achievements">
-    <div class="wrap">
-      <div class="lbl">Recognition</div>
-      <h2 class="stitle">Achievements & <span>Awards</span></h2>
-      <div class="ag">
-        <div class="ac">
-          <div class="ai"><svg width="20" height="20" viewBox="0 0 24 24" fill="#f59e0b">
-              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-            </svg></div>
-          <div class="att">Winner: France's Largest Engineering School Entrepreneurship Challenge 2025</div>
-          <div class="adc">Co-founded ETLia, an AI platform automating ETL pipelines via natural language queries.</div>
-        </div>
-        <div class="ac">
-          <div class="ai"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f59e0b"
-              stroke-width="2.5">
-              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
-              <polyline points="22 4 12 14.01 9 11.01" />
-            </svg></div>
-          <div class="att">1st in Class: Data Analysis, ENS IIE</div>
-          <div class="adc">Ranked first in Data Analysis among all engineering students at ENS IIE (Paris Saclay).</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── EDUCATION ─────────────────────────────────────────────────────────── -->
-  <section class="sec sec-alt" id="education">
-    <div class="wrap">
-      <div class="lbl">Background</div>
-      <h2 class="stitle">Education & <span>Training</span></h2>
-      <div class="eg">
-        <div class="ec">
-          <div class="eyr">2026–2027</div>
-          <div>
-            <div class="esc">ENSIIE · Université Paris-Saclay</div>
-            <div class="edg">Double Degree ENSIIE–M2IA · Université Paris-Saclay</div>
-            <div class="edd">M2IA &amp; ENSIIE courses: Data Readiness and Evaluation in AI Systems, NLP Today, Deep Learning for NLP, Information Retrieval 2: Recent Advances, Reinforcement Learning, Probabilistic Graphical Models (PGM), Probabilistic Generative Models, Advanced Optimization and Automated ML, Scientific Machine Learning, and Signal Processing M2 (chosen option).</div>
-          </div>
-        </div>
-        <div class="ec">
-          <div class="eyr">Winter 2026</div>
-          <div>
-            <div class="esc">McMaster University · Canada</div>
-            <div class="edg">Exchange Semester</div>
-            <div class="edd">Neural Networks & ML, Applied AI (NLP, Computer Vision, LLMs), Generalized Linear Models,
-              Time Series (ARIMA/Box-Jenkins), Financial Markets & Derivatives: stochastic calculus and Black-Scholes.
-            </div>
-          </div>
-        </div>
-        <div class="ec">
-          <div class="eyr">2022–2024</div>
-          <div>
-            <div class="esc">Lycée Albert Schweitzer · Mulhouse</div>
-            <div class="edg">CPGE MP*: Classe Préparatoire aux Grandes Écoles</div>
-            <div class="edd">Intensive two-year program in advanced mathematics, physics, and computer science for
-              France's top engineering schools.</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── CONTACT ───────────────────────────────────────────────────────────── -->
-  <section class="sec" id="contact">
-    <div class="wrap">
-      <div class="lbl">Get In Touch</div>
-      <h2 class="stitle">Let's <span>Connect</span></h2>
-      <div class="cg">
-        <div class="ci">
-          <p>I'm actively seeking a <strong>6-month end-of-studies AI / Machine Learning internship from March 2027</strong>. If you have an
-            opportunity or just want to talk AI, I'd love to hear from you.</p>
-          <div class="clinks">
-            <a href="mailto:mouhamed.nouroudine.cisse@gmail.com" class="clink">
-              <div class="cico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9"
-                  stroke-width="2">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                  <polyline points="22,6 12,13 2,6" />
-                </svg></div>
-              <div>
-                <div class="clb">Email</div>
-                <div class="cv">mouhamed.nouroudine.cisse@gmail.com</div>
-              </div>
-            </a>
-            <a href="https://linkedin.com/in/mouhamed-nourou-dine-cisse-094159327" target="_blank" class="clink">
-              <div class="cico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9"
-                  stroke-width="2">
-                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                  <rect x="2" y="9" width="4" height="12" />
-                  <circle cx="4" cy="4" r="2" />
-                </svg></div>
-              <div>
-                <div class="clb">LinkedIn</div>
-                <div class="cv">Mouhamed Nourou Dine Cisse</div>
-              </div>
-            </a>
-            <a href="https://github.com/nourou-dine-cisse" target="_blank" class="clink">
-              <div class="cico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9"
-                  stroke-width="2">
-                  <path
-                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                </svg></div>
-              <div>
-                <div class="clb">GitHub</div>
-                <div class="cv">nourou-dine-cisse</div>
-              </div>
-            </a>
-            <div class="clink">
-              <div class="cico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0ea5e9"
-                  stroke-width="2">
-                  <path
-                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 14 19.79 19.79 0 0 1 1.62 5.38 2 2 0 0 1 3.61 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.09a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 17z" />
-                </svg></div>
-              <div>
-                <div class="clb">Phone</div>
-                <div class="cv">+33 6 08 50 85 18</div>
-              </div>
-            </div>
-          </div>
-        </div>
+  <!-- Hero -->
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
         <div>
-          <div class="id-card">
-            <div class="id-m">MND<b>.</b></div>
-            <div class="id-city">Paris, France · Open to relocation</div>
-            <div class="id-chips">
-              <span class="lchip">French: Native</span><span class="lchip">English: C2</span><span class="lchip">Arabic:
-                B2</span><span class="lchip">German: B1</span>
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span>Seeking a 6-month end-of-studies internship · March 2027</span>
+          </div>
+          <h1 class="hero-title">Mouhamed Nourou Dine Cisse</h1>
+          <div class="hero-role" id="h-role">AI / Machine Learning Engineer</div>
+          <p class="hero-desc">Final-year AI &amp; Applied Mathematics engineer (ENSIIE &amp; M2IA, Université Paris-Saclay). Building production multi-agent systems, multimodal vision-language retrieval, quantitative ML, and RL from first principles.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">
+              <span>View Projects</span>
+            </a>
+            <a href="https://raw.githubusercontent.com/nourou-dine-cisse/Portfolio-Website/main/Resume_AI_ML_Data_Science.pdf" class="btn-secondary" download="Resume_AI_ML_Data_Science.pdf">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download CV</span>
+            </a>
+          </div>
+          <div class="hero-quick-links">
+            <a href="https://github.com/nourou-dine-cisse" target="_blank" rel="noopener noreferrer">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+              <span>github.com/nourou-dine-cisse</span>
+            </a>
+            <a href="https://linkedin.com/in/mouhamed-nourou-dine-cisse-094159327" target="_blank" rel="noopener noreferrer">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:mouhamed.nouroudine.cisse@gmail.com">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <span>mouhamed.nouroudine.cisse@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="surface-card" aria-label="Interactive mathematical surface visualization">
+          <div class="surface-header">
+            <strong>f(x, y) : Surface Dynamics</strong>
+            <span>ENSIIE · M2IA · Paris-Saclay</span>
+          </div>
+          <div class="surface-canvas-wrap">
+            <canvas id="math-surface"></canvas>
+          </div>
+          <div class="surface-footer">
+            <div class="sf-item">
+              <div class="sf-val">24</div>
+              <div class="sf-lbl">ML &amp; AI Projects</div>
+            </div>
+            <div class="sf-item">
+              <div class="sf-val">1st</div>
+              <div class="sf-lbl">Data Analysis Rank</div>
+            </div>
+            <div class="sf-item">
+              <div class="sf-val">2025</div>
+              <div class="sf-lbl">1st Prize Startup</div>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <footer>Built by <b>Mouhamed Nourou Dine Cisse</b> · 2026 · Seeking a 6-month end-of-studies internship from March 2027</footer>
+    <!-- About -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2 class="section-title">About</h2>
+            <p class="section-sub">Applied mathematics foundations paired with production AI systems engineering.</p>
+          </div>
+        </div>
+        <div class="about-grid reveal">
+          <div class="about-prose">
+            <p>I'm <strong>Mouhamed Nourou Dine Cisse</strong>, a final-year Applied Mathematics &amp; Computer Science engineering student pursuing the <strong>ENSIIE–M2IA double degree at Université Paris-Saclay</strong>, following an academic exchange at <strong>McMaster University (Canada)</strong>.</p>
+            <p>I bridge mathematical rigor and production AI engineering: from enterprise multi-agent RAG platforms (<strong>Publicis Groupe / Prodigious France</strong>) and fullstack AI apps (<strong>EasyPly</strong>) to vision-language retrieval (<strong>ColPali</strong>), neural delta hedging on options surfaces, and reinforcement learning from scratch.</p>
+            <p>Ranked 1st in Data Analysis at ENSIIE and co-founder of <strong>ETLia</strong> (1st Prize, <strong>France's largest Engineering School Entrepreneurship Challenge 2025</strong>), I am now seeking a <strong>6-month end-of-studies AI / ML internship starting March 2027</strong>.</p>
+            <p><a href="mailto:mouhamed.nouroudine.cisse@gmail.com">mouhamed.nouroudine.cisse@gmail.com</a> · Paris, France</p>
+          </div>
+          <div class="metrics-grid">
+            <div class="metric-cell">
+              <div class="metric-num">24</div>
+              <div class="metric-lbl">Major ML Projects</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-num">1st</div>
+              <div class="metric-lbl">Class Rank · Data Analysis</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-num">4</div>
+              <div class="metric-lbl">Languages Spoken</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-num">2025</div>
+              <div class="metric-lbl">Entrepreneurship Win</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2 class="section-title">Technical Stack</h2>
+            <p class="section-sub">Core modeling paradigms, frameworks, languages, and production infrastructure.</p>
+          </div>
+        </div>
+        <div class="skills-grid reveal">
+          <div class="skill-group">
+            <h3>AI &amp; Machine Learning</h3>
+            <div class="chip-list">
+              <span class="chip core">Deep Learning</span>
+              <span class="chip core">Vision-Language Models</span>
+              <span class="chip core">Reinforcement Learning</span>
+              <span class="chip core">Computer Vision</span>
+              <span class="chip core">NLP</span>
+              <span class="chip core">Graph Neural Networks</span>
+              <span class="chip">LLMs &amp; RAG</span>
+              <span class="chip">Multi-Task Learning</span>
+              <span class="chip">Transformers &amp; LoRA</span>
+              <span class="chip">Quantitative ML</span>
+              <span class="chip">Model Deployment</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Frameworks &amp; Libraries</h3>
+            <div class="chip-list">
+              <span class="chip core">PyTorch</span>
+              <span class="chip core">PyTorch Geometric</span>
+              <span class="chip core">LangGraph / LangChain</span>
+              <span class="chip core">Scikit-Learn</span>
+              <span class="chip core">Gymnasium</span>
+              <span class="chip">HuggingFace</span>
+              <span class="chip">FAISS</span>
+              <span class="chip">TensorFlow / Keras</span>
+              <span class="chip">Statsmodels</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <div class="chip-list">
+              <span class="chip core">Python</span>
+              <span class="chip">C++17</span>
+              <span class="chip">R</span>
+              <span class="chip">SQL</span>
+              <span class="chip">C</span>
+              <span class="chip">Java</span>
+              <span class="chip">JavaScript / TypeScript</span>
+              <span class="chip">Bash</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Data &amp; Cloud Infrastructure</h3>
+            <div class="chip-list">
+              <span class="chip core">FastAPI</span>
+              <span class="chip core">PostgreSQL / Supabase</span>
+              <span class="chip core">Docker</span>
+              <span class="chip">Pandas &amp; NumPy</span>
+              <span class="chip">ETL Pipelines</span>
+              <span class="chip">Vercel</span>
+              <span class="chip">Cloudflare Workers AI</span>
+              <span class="chip">Oracle Cloud</span>
+              <span class="chip">Streamlit</span>
+              <span class="chip">Git &amp; Linux</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2 class="section-title">Experience</h2>
+            <p class="section-sub">Production AI systems and predictive modeling delivered in industry.</p>
+          </div>
+        </div>
+        <div class="exp-list reveal">
+          <article class="exp-row">
+            <div>
+              <div class="exp-meta-date">May 11 – Jul 17, 2026</div>
+              <div class="exp-meta-org">Prodigious France · Publicis Groupe</div>
+              <div class="exp-meta-loc">Paris, France</div>
+            </div>
+            <div>
+              <h3 class="exp-role">AI &amp; Data Engineering Intern</h3>
+              <ul class="exp-bullets">
+                <li><strong>AI Platform Development:</strong> Designed and developed Spielberg, an operational data centralization platform for Prodigious France.</li>
+                <li><strong>Multi-Agent AI &amp; RAG:</strong> Built LangGraph supervisor-worker agents and a retrieval-augmented generation pipeline for internal business data.</li>
+                <li><strong>Backend Engineering:</strong> Delivered production-oriented FastAPI services and PostgreSQL integrations, documented in a 54-page engineering thesis.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="exp-row">
+            <div>
+              <div class="exp-meta-date">May – Aug 2025</div>
+              <div class="exp-meta-org">Bangath Systems &amp; Gainde 2k</div>
+              <div class="exp-meta-loc">Paris / Dakar</div>
+            </div>
+            <div>
+              <h3 class="exp-role">Machine Learning Intern</h3>
+              <ul class="exp-bullets">
+                <li><strong>ML Modeling:</strong> Predictive suite for Port of Dakar (110,260 records): Random Forest (F1=0.96) for irregularity detection, SARIMA (MAE=0.67) for dossier traffic forecasting.</li>
+                <li><strong>Data Engineering:</strong> Secure Oracle Cloud pipeline with SQL/PLSQL across 136 variables, managing a 12% missing value rate.</li>
+                <li><strong>Deployment:</strong> Real-time FastAPI inference microservices integrated with Oracle APEX dashboards for live business intelligence.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2 class="section-title">Selected &amp; Archive Projects</h2>
+            <p class="section-sub">Research reproductions, from-scratch implementations, and deployed AI applications.</p>
+          </div>
+        </div>
+
+        <div class="project-controls reveal">
+          <div class="search-row">
+            <div class="search-box">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              <input type="search" id="project-search" class="search-input" placeholder="Search projects, models, or tech (e.g. PyTorch, RAG, RL)..." aria-label="Search projects">
+            </div>
+            <div class="results-count" id="results-count"></div>
+          </div>
+          <div class="filter-bar" id="fbar"></div>
+        </div>
+
+        <div id="projects-root"></div>
+      </div>
+    </section>
+
+    <!-- Education & Recognition -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2 class="section-title">Education &amp; Recognition</h2>
+            <p class="section-sub">Academic background across applied mathematics, artificial intelligence, and entrepreneurship.</p>
+          </div>
+        </div>
+
+        <div class="edu-awards-grid reveal">
+          <div class="edu-list">
+            <article class="edu-card">
+              <div class="edu-top">
+                <div class="edu-school">ENSIIE · Université Paris-Saclay</div>
+                <div class="edu-year">2026–2027</div>
+              </div>
+              <div class="edu-degree">Double Degree ENSIIE–M2IA · Université Paris-Saclay</div>
+              <div class="edu-details">M2IA &amp; ENSIIE courses: Data Readiness and Evaluation in AI Systems, NLP Today, Deep Learning for NLP, Information Retrieval 2: Recent Advances, Reinforcement Learning, Probabilistic Graphical Models (PGM), Probabilistic Generative Models, Advanced Optimization and Automated ML, Scientific Machine Learning, and Signal Processing M2 (chosen option).</div>
+            </article>
+
+            <article class="edu-card">
+              <div class="edu-top">
+                <div class="edu-school">McMaster University · Canada</div>
+                <div class="edu-year">Winter 2026</div>
+              </div>
+              <div class="edu-degree">Exchange Semester</div>
+              <div class="edu-details">Neural Networks &amp; ML, Applied AI (NLP, Computer Vision, LLMs), Generalized Linear Models, Time Series (ARIMA/Box-Jenkins), Financial Markets &amp; Derivatives: stochastic calculus and Black-Scholes.</div>
+            </article>
+
+            <article class="edu-card">
+              <div class="edu-top">
+                <div class="edu-school">Lycée Albert Schweitzer · Mulhouse</div>
+                <div class="edu-year">2022–2024</div>
+              </div>
+              <div class="edu-degree">CPGE MP*: Classe Préparatoire aux Grandes Écoles</div>
+              <div class="edu-details">Intensive two-year program in advanced mathematics, physics, and computer science for France's top engineering schools.</div>
+            </article>
+          </div>
+
+          <div class="awards-stack">
+            <article class="award-card">
+              <div class="award-title">Winner: France's Largest Engineering School Entrepreneurship Challenge 2025</div>
+              <div class="award-desc">Co-founded ETLia, an AI platform automating ETL pipelines via natural language queries.</div>
+            </article>
+
+            <article class="award-card">
+              <div class="award-title">1st in Class: Data Analysis, ENSIIE</div>
+              <div class="award-desc">Ranked first in Data Analysis among all engineering students at ENSIIE (Université Paris-Saclay).</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <h2 class="section-title">Contact</h2>
+            <p class="section-sub">Open to AI Research, Machine Learning Engineering, and Quantitative ML internships.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid reveal">
+          <div>
+            <p class="contact-lead">I'm actively seeking a <strong>6-month end-of-studies AI / Machine Learning internship from March 2027</strong>. If you have an opportunity or want to discuss research and engineering, feel free to reach out directly.</p>
+            <div class="contact-links">
+              <a href="mailto:mouhamed.nouroudine.cisse@gmail.com" class="contact-item">
+                <div class="contact-ico">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </div>
+                <div class="contact-meta">
+                  <div class="contact-lbl">Email</div>
+                  <div class="contact-val">mouhamed.nouroudine.cisse@gmail.com</div>
+                </div>
+              </a>
+
+              <a href="https://linkedin.com/in/mouhamed-nourou-dine-cisse-094159327" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <div class="contact-ico">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                    <rect x="2" y="9" width="4" height="12" />
+                    <circle cx="4" cy="4" r="2" />
+                  </svg>
+                </div>
+                <div class="contact-meta">
+                  <div class="contact-lbl">LinkedIn</div>
+                  <div class="contact-val">Mouhamed Nourou Dine Cisse</div>
+                </div>
+              </a>
+
+              <a href="https://github.com/nourou-dine-cisse" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <div class="contact-ico">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                </div>
+                <div class="contact-meta">
+                  <div class="contact-lbl">GitHub</div>
+                  <div class="contact-val">nourou-dine-cisse</div>
+                </div>
+              </a>
+
+              <div class="contact-item">
+                <div class="contact-ico">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 14 19.79 19.79 0 0 1 1.62 5.38 2 2 0 0 1 3.61 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.09a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 17z" />
+                  </svg>
+                </div>
+                <div class="contact-meta">
+                  <div class="contact-lbl">Phone</div>
+                  <div class="contact-val">+33 6 08 50 85 18</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="profile-card">
+            <div class="profile-card-head">
+              <div class="profile-monogram">MND<span>.</span>CISSE</div>
+              <span class="badge-ongoing"><span class="badge-ongoing-dot"></span><span>March 2027</span></span>
+            </div>
+            <div class="profile-loc">Paris, France · Open to relocation</div>
+            <div class="lang-grid">
+              <div class="lang-pill">French: Native</div>
+              <div class="lang-pill">English: C2</div>
+              <div class="lang-pill">Arabic: B2</div>
+              <div class="lang-pill">German: B1</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>Mouhamed Nourou Dine Cisse</strong> · 2026</div>
+      <div>Seeking a 6-month end-of-studies internship from March 2027</div>
+    </div>
+  </footer>
 
   <script>
-    // ═══════════════════════════════════════════════════════════════════════
-    //  PROJECTS  —  add new entries here to extend the portfolio
-    // ═══════════════════════════════════════════════════════════════════════
     const PROJECTS = [
       {
         "title": "Neural Delta Hedging & Implied Volatility Surface Dynamics",
@@ -2365,18 +2400,19 @@
       'Education': 'Formation',
       'Contact': 'Contact',
       'Seeking a 6-month end-of-studies internship · March 2027': 'À la recherche d’un stage de fin d’études de 6 mois · mars 2027',
+      'Final-year AI & Applied Mathematics engineer (ENSIIE & M2IA, Université Paris-Saclay). Building production multi-agent systems, multimodal vision-language retrieval, quantitative ML, and RL from first principles.': 'Ingénieur en dernière année en IA et mathématiques appliquées (ENSIIE & M2IA, Université Paris-Saclay). Conception de systèmes multi-agents en production, recherche multimodale vision-langage, ML quantitatif et RL depuis zéro.',
       'View Projects': 'Voir les projets',
       'Download CV': 'Télécharger le CV',
-      'Scroll': 'Défiler',
-      'About Me': 'À propos de moi',
-      'Crafting Intelligence,': 'Créer des systèmes intelligents,',
-      'One Model at a Time': 'un modèle à la fois',
+      'f(x, y) : Surface Dynamics': 'f(x, y) : Dynamique de surface',
+      'ML & AI Projects': 'Projets ML & IA',
+      'Data Analysis Rank': 'Rang Analyse de Données',
+      '1st Prize Startup': '1er Prix Startup',
+      'Applied mathematics foundations paired with production AI systems engineering.': 'Fondations en mathématiques appliquées alliées à l’ingénierie IA en production.',
       "I'm": 'Je suis ',
       ', a final-year Applied Mathematics & Computer Science engineering student pursuing the': ', étudiant en dernière année d’ingénierie en mathématiques appliquées et informatique, préparant le ',
       'ENSIIE–M2IA double degree at Université Paris-Saclay': 'double diplôme ENSIIE–M2IA à l’Université Paris-Saclay',
       ', following an academic exchange at': ', à la suite d’un échange académique à ',
       'McMaster University (Canada)': 'McMaster University (Canada)',
-      'Final-year AI & Applied Mathematics engineer (ENSIIE & M2IA, Université Paris-Saclay). Building production multi-agent systems, multimodal vision-language retrieval, quantitative ML, and RL from first principles.': 'Ingénieur en dernière année en IA et mathématiques appliquées (ENSIIE & M2IA, Université Paris-Saclay). Conception de systèmes multi-agents en production, recherche multimodale vision-langage, ML quantitatif et RL depuis zéro.',
       'I bridge mathematical rigor and production AI engineering: from enterprise multi-agent RAG platforms (': 'J’allie rigueur mathématique et ingénierie IA de production : des plateformes multi-agents et RAG d’entreprise (',
       ') and fullstack AI apps (': ') et applications IA fullstack (',
       ') to vision-language retrieval (': ') à la recherche multimodale vision-langage (',
@@ -2390,408 +2426,389 @@
       'Class Rank · Data Analysis': 'Classement · analyse de données',
       'Languages Spoken': 'Langues parlées',
       'Entrepreneurship Win': 'Prix d’entrepreneuriat',
-      'Tech Stack': 'Technologies',
-      'Tools &': 'Outils et',
-      'Technologies': 'technologies',
-      'Currently working with': 'Technologies utilisées actuellement',
-      'AI · Machine Learning': 'IA · Machine learning',
-      'Frameworks': 'Frameworks',
+      'Technical Stack': 'Stack technique',
+      'Core modeling paradigms, frameworks, languages, and production infrastructure.': 'Paradigmes de modélisation, frameworks, langages et infrastructure de production.',
+      'AI & Machine Learning': 'IA & Machine Learning',
+      'Frameworks & Libraries': 'Frameworks & Bibliothèques',
       'Languages': 'Langages',
-      'Data · Infrastructure': 'Données · infrastructure',
-      'Career': 'Parcours',
-      'Professional': 'Expérience',
-      'AI & Data Engineering Intern': 'Stagiaire en IA et ingénierie des données',
+      'Data & Cloud Infrastructure': 'Données & Infrastructure Cloud',
+      'Production AI systems and predictive modeling delivered in industry.': 'Systèmes IA en production et modélisation prédictive déployés en entreprise.',
       'May 11 – Jul 17, 2026': '11 mai – 17 juillet 2026',
-      'Prodigious France · Publicis Groupe · Paris': 'Prodigious France · Publicis Groupe · Paris',
+      'AI & Data Engineering Intern': 'Stagiaire en IA et ingénierie des données',
       'AI Platform Development:': 'Développement de plateforme IA :',
       'Designed and developed Spielberg, an operational data centralization platform for Prodigious France.': 'Conception et développement de Spielberg, une plateforme de centralisation des données opérationnelles de Prodigious France.',
       'Multi-Agent AI & RAG:': 'Agents IA et RAG :',
       'Built LangGraph supervisor-worker agents and a retrieval-augmented generation pipeline for internal business data.': 'Création d’agents superviseur-exécutants avec LangGraph et d’un pipeline de génération augmentée par récupération pour les données internes.',
       'Backend Engineering:': 'Ingénierie backend :',
       'Delivered production-oriented FastAPI services and PostgreSQL integrations, documented in a 54-page engineering thesis.': 'Développement de services FastAPI adaptés à la production et d’intégrations PostgreSQL, documentés dans un mémoire d’ingénieur de 54 pages.',
-      'Machine Learning Intern': 'Stagiaire en machine learning',
       'May – Aug 2025': 'Mai – août 2025',
+      'Machine Learning Intern': 'Stagiaire en machine learning',
       'ML Modeling:': 'Modélisation ML :',
       'Predictive suite for Port of Dakar (110,260 records): Random Forest (F1=0.96) for irregularity detection, SARIMA (MAE=0.67) for dossier traffic forecasting.': 'Modèles prédictifs pour le port de Dakar (110 260 enregistrements) : Random Forest (F1=0,96) pour détecter les irrégularités et SARIMA (MAE=0,67) pour prévoir le trafic des dossiers.',
       'Data Engineering:': 'Ingénierie des données :',
       'Secure Oracle Cloud pipeline with SQL/PLSQL across 136 variables, managing a 12% missing value rate.': 'Pipeline sécurisé sur Oracle Cloud et SQL/PLSQL couvrant 136 variables, avec 12 % de valeurs manquantes.',
       'Deployment:': 'Déploiement :',
       'Real-time FastAPI inference microservices integrated with Oracle APEX dashboards for live business intelligence.': 'Microservices d’inférence FastAPI en temps réel, intégrés à des tableaux de bord Oracle APEX pour l’analyse métier.',
-      'Work': 'Projets',
-      'Featured': 'À la une',
-      'Recognition': 'Distinctions',
-      'Achievements &': 'Réalisations et',
-      'Awards': 'récompenses',
-      "Winner: France's Largest Engineering School Entrepreneurship Challenge 2025": 'Lauréat : Challenge Entreprendre 2025, concours d’entrepreneuriat des écoles d’ingénieurs',
-      'Co-founded ETLia, an AI platform automating ETL pipelines via natural language queries.': 'Cofondateur d’ETLia, une plateforme d’IA qui automatise les pipelines ETL à partir de requêtes en langage naturel.',
-      '1st in Class: Data Analysis, ENS IIE': '1er de la promotion : analyse de données à l’ENSIIE',
-      'Ranked first in Data Analysis among all engineering students at ENS IIE (Paris Saclay).': 'Classé premier en analyse de données parmi les élèves ingénieurs de l’ENSIIE (Université Paris-Saclay).',
-      'Background': 'Formation',
-      'Education &': 'Études et',
-      'Training': 'formation',
-      'Exchange Semester': 'Semestre d’échange',
-      'Neural Networks & ML, Applied AI (NLP, Computer Vision, LLMs), Generalized Linear Models, Time Series (ARIMA/Box-Jenkins), Financial Markets & Derivatives: stochastic calculus and Black-Scholes.': 'Réseaux de neurones et machine learning, IA appliquée (TAL, vision par ordinateur, LLM), modèles linéaires généralisés, séries temporelles (ARIMA/Box-Jenkins), marchés financiers et produits dérivés : calcul stochastique et Black-Scholes.',
+      'Selected & Archive Projects': 'Projets sélectionnés et archives',
+      'Research reproductions, from-scratch implementations, and deployed AI applications.': 'Reproductions de recherche, implémentations from scratch et applications IA déployées.',
+      'Education & Recognition': 'Formation et distinctions',
+      'Academic background across applied mathematics, artificial intelligence, and entrepreneurship.': 'Parcours académique en mathématiques appliquées, intelligence artificielle et entrepreneuriat.',
       'Double Degree ENSIIE–M2IA · Université Paris-Saclay': 'Double diplôme ENSIIE–M2IA · Université Paris-Saclay',
       'M2IA & ENSIIE courses: Data Readiness and Evaluation in AI Systems, NLP Today, Deep Learning for NLP, Information Retrieval 2: Recent Advances, Reinforcement Learning, Probabilistic Graphical Models (PGM), Probabilistic Generative Models, Advanced Optimization and Automated ML, Scientific Machine Learning, and Signal Processing M2 (chosen option).': 'Cours du M2IA & ENSIIE : Data Readiness and Evaluation in AI Systems, NLP Today, Deep Learning for NLP, Information Retrieval 2 : Recent Advances, Reinforcement Learning, Modèles Graphiques Probabilistes (PGM), Modèles Génératifs Probabilistes, Advanced Optimization and Automated ML, Scientific Machine Learning et Signal Processing M2 (option choisie).',
-      'Probability, Statistics, Stochastic Processes, Data Analysis, Machine Learning, Deep Learning, Graph Theory and Markov Chains.': 'Probabilités, statistiques, processus stochastiques, analyse de données, machine learning, deep learning, théorie des graphes et chaînes de Markov.',
+      'Winter 2026': 'Hiver 2026',
+      'Exchange Semester': 'Semestre d’échange',
+      'Neural Networks & ML, Applied AI (NLP, Computer Vision, LLMs), Generalized Linear Models, Time Series (ARIMA/Box-Jenkins), Financial Markets & Derivatives: stochastic calculus and Black-Scholes.': 'Réseaux de neurones et machine learning, IA appliquée (TAL, vision par ordinateur, LLM), modèles linéaires généralisés, séries temporelles (ARIMA/Box-Jenkins), marchés financiers et produits dérivés : calcul stochastique et Black-Scholes.',
       'CPGE MP*: Classe Préparatoire aux Grandes Écoles': 'CPGE MP* : classe préparatoire aux grandes écoles',
       "Intensive two-year program in advanced mathematics, physics, and computer science for France's top engineering schools.": 'Formation intensive de deux ans en mathématiques avancées, physique et informatique, préparant aux concours des grandes écoles d’ingénieurs.',
-      'Get In Touch': 'Me contacter',
-      "Let's": 'Restons',
-      'Connect': 'en contact',
+      "Winner: France's Largest Engineering School Entrepreneurship Challenge 2025": 'Lauréat : Challenge Entreprendre 2025, concours d’entrepreneuriat des écoles d’ingénieurs',
+      'Co-founded ETLia, an AI platform automating ETL pipelines via natural language queries.': 'Cofondateur d’ETLia, une plateforme d’IA qui automatise les pipelines ETL à partir de requêtes en langage naturel.',
+      '1st in Class: Data Analysis, ENSIIE': '1er de la promotion : analyse de données à l’ENSIIE',
+      'Ranked first in Data Analysis among all engineering students at ENSIIE (Université Paris-Saclay).': 'Classé premier en analyse de données parmi les élèves ingénieurs de l’ENSIIE (Université Paris-Saclay).',
+      'Open to AI Research, Machine Learning Engineering, and Quantitative ML internships.': 'Ouvert aux stages en recherche IA, ingénierie Machine Learning et ML quantitatif.',
       "I'm actively seeking a": 'Je recherche actuellement un',
       '6-month end-of-studies AI / Machine Learning internship from March 2027': 'stage de fin d’études de 6 mois en IA / machine learning à partir de mars 2027',
-      "If you have an": 'Si vous avez une',
-      "opportunity or just want to talk AI, I'd love to hear from you.": 'opportunité ou souhaitez échanger sur l’IA, contactez-moi.',
+      '. If you have an opportunity or want to discuss research and engineering, feel free to reach out directly.': '. Si vous avez une opportunité ou souhaitez échanger sur la recherche et l’ingénierie, n’hésitez pas à me contacter.',
       'Email': 'Courriel',
-      'LinkedIn': 'LinkedIn',
       'Phone': 'Téléphone',
+      'March 2027': 'Mars 2027',
       'Paris, France · Open to relocation': 'Paris, France · mobilité géographique',
-      'French: Native': 'Français : langue maternelle',
+      'French: Native': 'Français : natif',
       'English: C2': 'Anglais : C2',
-      'Arabic:': 'Arabe :',
+      'Arabic: B2': 'Arabe : B2',
       'German: B1': 'Allemand : B1',
-      'Built by': 'Site créé par',
-      'Seeking a 6-month end-of-studies internship from March 2027': 'À la recherche d’un stage de fin d’études de 6 mois à partir de mars 2027',
-      'Code': 'Code',
-      'Rapport': 'Rapport',
-      'Présentation': 'Présentation',
-      'Demo': 'Démo',
-      'Toggle theme': 'Changer de thème'
+      'Seeking a 6-month end-of-studies internship from March 2027': 'À la recherche d’un stage de fin d’études de 6 mois à partir de mars 2027'
     };
 
     let currentLanguage = localStorage.getItem('portfolio-language') === 'fr' ? 'fr' : 'en';
     let activeProjectFilter = 'All';
+    let searchQuery = '';
     let staticTextNodes = [];
 
-    // ═══════════════════════════════════════════════════════════════════════
-    //  DARK MODE TOGGLE
-    // ═══════════════════════════════════════════════════════════════════════
+    // ── Theme toggle ──────────────────────────────────────────────────────
     const html = document.documentElement;
-    const saved = localStorage.getItem('theme') || 'light';
-    html.dataset.theme = saved;
+    let isDark = (localStorage.getItem('theme') || 'light') === 'dark';
+    html.dataset.theme = isDark ? 'dark' : 'light';
 
     document.getElementById('theme-btn').addEventListener('click', () => {
-      const next = html.dataset.theme === 'dark' ? 'light' : 'dark';
-      html.dataset.theme = next;
-      localStorage.setItem('theme', next);
-      // Update neural network colors on theme switch
-      isDark = next === 'dark';
+      isDark = !isDark;
+      html.dataset.theme = isDark ? 'dark' : 'light';
+      localStorage.setItem('theme', html.dataset.theme);
     });
-    let isDark = saved === 'dark';
 
-    // ═══════════════════════════════════════════════════════════════════════
-    //  NEURAL NETWORK — 3D canvas (node + pulse animation)
-    // ═══════════════════════════════════════════════════════════════════════
+    // ── Mobile menu ───────────────────────────────────────────────────────
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    menuBtn.addEventListener('click', () => {
+      const open = mobileDrawer.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+    });
+    mobileDrawer.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        mobileDrawer.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // ── Interactive 3D Mathematical Surface (Volatility / Loss Landscape) ─
     (function () {
-      const c = document.getElementById('neural-canvas');
-      if (!c) return;
-      const ctx = c.getContext('2d');
-      const FOV = 380, N = 62, THRESH = 200, SPD = 0.18;
+      const canvas = document.getElementById('math-surface');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-      let W, H, nodes;
+      let W = 0, H = 0, dpr = 1;
+      let targetYaw = 0.65, targetPitch = 0.62;
+      let yaw = 0.65, pitch = 0.62;
+      let t = 0;
 
       function resize() {
-        W = c.width = window.innerWidth;
-        H = c.height = window.innerHeight;
+        const rect = canvas.parentElement.getBoundingClientRect();
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        W = Math.max(240, rect.width);
+        H = Math.max(180, rect.height);
+        canvas.width = W * dpr;
+        canvas.height = H * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       }
 
-      function init() {
-        resize();
-        nodes = Array.from({ length: N }, (_, i) => ({
-          x: (Math.random() - .5) * 700,
-          y: (Math.random() - .5) * 600,
-          z: (Math.random() - .5) * 400,
-          vx: (Math.random() - .5) * SPD,
-          vy: (Math.random() - .5) * SPD,
-          vz: (Math.random() - .5) * SPD * .6,
-          phase: Math.random() * Math.PI * 2,
-        }));
-      }
-
-      const pulses = [];
-      function spawnPulse() {
-        const a = Math.floor(Math.random() * N);
-        let best = -1, bestD = Infinity;
-        nodes.forEach((n, i) => {
-          if (i === a) return;
-          const dx = nodes[a].x - n.x, dy = nodes[a].y - n.y, dz = nodes[a].z - n.z;
-          const d = Math.sqrt(dx * dx + dy * dy + dz * dz);
-          if (d < THRESH && d < bestD) { bestD = d; best = i; }
-        });
-        if (best !== -1) pulses.push({ a, b: best, t: 0 });
-        if (pulses.length > 10) pulses.shift();
-      }
-      setInterval(spawnPulse, 500);
-
-      let mx = 0, my = 0, tmx = 0, tmy = 0;
-      window.addEventListener('mousemove', e => {
-        tmx = (e.clientX / window.innerWidth - .5) * .4;
-        tmy = (e.clientY / window.innerHeight - .5) * .18;
+      canvas.parentElement.addEventListener('mousemove', e => {
+        const r = canvas.parentElement.getBoundingClientRect();
+        const nx = (e.clientX - r.left) / r.width - 0.5;
+        const ny = (e.clientY - r.top) / r.height - 0.5;
+        targetYaw = 0.65 + nx * 0.7;
+        targetPitch = 0.62 + ny * 0.35;
       });
-      window.addEventListener('resize', init);
 
-      function proj(n, rX, rY) {
-        const cy = Math.cos(rY), sy = Math.sin(rY), cx2 = Math.cos(rX), sx = Math.sin(rX);
-        let rx = n.x * cy - n.z * sy, rz = n.x * sy + n.z * cy;
-        let ry = n.y * cx2 - rz * sx; rz = n.y * sx + rz * cx2;
-        const s = FOV / (FOV + rz + 260);
-        return { sx: W / 2 + rx * s, sy: H / 2 + ry * s, s, rz };
+      canvas.parentElement.addEventListener('mouseleave', () => {
+        targetYaw = 0.65;
+        targetPitch = 0.62;
+      });
+
+      window.addEventListener('resize', resize);
+
+      const GRID = 24;
+      function zFunc(u, v, time) {
+        const smile = 0.26 * u * u;
+        const wave = 0.24 * Math.sin(u * 2.1 + time) * Math.cos(v * 1.8 - time * 0.65);
+        const ridge = 0.22 * Math.exp(-((u + 0.38) * (u + 0.38) + (v - 0.28) * (v - 0.28)) * 1.3);
+        return smile + wave + ridge - 0.22;
       }
 
-      let frame = 0;
-      function draw() {
-        requestAnimationFrame(draw);
+      function project(x, y, z, cy, sy, cp, sp) {
+        const rx = x * cy - y * sy;
+        const ry = x * sy + y * cy;
+        const rz = z;
+        const py = ry * cp - rz * sp;
+        const pz = ry * sp + rz * cp;
+        const scale = Math.min(W, H) * 0.78 / (2.55 + pz * 0.36);
+        return {
+          sx: W * 0.5 + rx * scale,
+          sy: H * 0.56 - py * scale,
+          depth: pz,
+          height: z
+        };
+      }
+
+      function render() {
         ctx.clearRect(0, 0, W, H);
-        frame++;
+        yaw += (targetYaw - yaw) * 0.05;
+        pitch += (targetPitch - pitch) * 0.05;
+        const autoYaw = yaw + (prefersReduced ? 0 : Math.sin(t * 0.35) * 0.16);
+        const cy = Math.cos(autoYaw), sy = Math.sin(autoYaw);
+        const cp = Math.cos(pitch), sp = Math.sin(pitch);
 
-        mx += (tmx - mx) * .04;
-        my += (tmy - my) * .04;
-        const rY = mx + frame * .0002;
-        const rX = my + Math.sin(frame * .0003) * .06;
+        const pts = [];
+        for (let i = 0; i <= GRID; i++) {
+          const row = [];
+          const u = (i / GRID) * 2.5 - 1.25;
+          for (let j = 0; j <= GRID; j++) {
+            const v = (j / GRID) * 2.5 - 1.25;
+            const z = zFunc(u, v, t);
+            row.push(project(u, v, z, cy, sy, cp, sp));
+          }
+          pts.push(row);
+        }
 
-        const p = nodes.map(n => proj(n, rX, rY));
-        const order = nodes.map((_, i) => i).sort((a, b) => p[b].rz - p[a].rz);
+        const primaryRgb = isDark ? '96, 165, 250' : '29, 78, 216';
+        const subtleRgb = isDark ? '148, 163, 184' : '100, 116, 139';
 
-        const lineColor = isDark ? '56,189,248' : '14,165,233';
-        const nodeColor = isDark ? '56,189,248' : '14,165,233';
-        const alpha = isDark ? 0.28 : 0.18;
-
-        // Lines
-        for (let ii = 0; ii < N; ii++) {
-          for (let jj = ii + 1; jj < N; jj++) {
-            const i = order[ii], j = order[jj];
-            const dx = nodes[i].x - nodes[j].x, dy = nodes[i].y - nodes[j].y, dz = nodes[i].z - nodes[j].z;
-            const d = Math.sqrt(dx * dx + dy * dy + dz * dz);
-            if (d < THRESH) {
-              const a = (1 - d / THRESH) * alpha;
-              ctx.beginPath();
-              ctx.moveTo(p[i].sx, p[i].sy);
-              ctx.lineTo(p[j].sx, p[j].sy);
-              ctx.strokeStyle = `rgba(${lineColor},${a})`;
-              ctx.lineWidth = .7;
-              ctx.stroke();
-            }
+        // Subtle translucent elevation shading per surface cell
+        for (let i = 0; i < GRID; i++) {
+          for (let j = 0; j < GRID; j++) {
+            const p00 = pts[i][j], p10 = pts[i + 1][j], p11 = pts[i + 1][j + 1], p01 = pts[i][j + 1];
+            const avgH = (p00.height + p10.height + p11.height + p01.height) * 0.25;
+            const norm = Math.max(0, Math.min(1, (avgH + 0.45) / 1.0));
+            const alpha = (isDark ? 0.04 : 0.03) + norm * (isDark ? 0.14 : 0.11);
+            ctx.beginPath();
+            ctx.moveTo(p00.sx, p00.sy);
+            ctx.lineTo(p10.sx, p10.sy);
+            ctx.lineTo(p11.sx, p11.sy);
+            ctx.lineTo(p01.sx, p01.sy);
+            ctx.closePath();
+            ctx.fillStyle = `rgba(${primaryRgb}, ${alpha.toFixed(3)})`;
+            ctx.fill();
           }
         }
 
-        // Pulses
-        pulses.forEach(pulse => {
-          pulse.t = Math.min(1, pulse.t + .022);
-          const px = p[pulse.a].sx + (p[pulse.b].sx - p[pulse.a].sx) * pulse.t;
-          const py = p[pulse.a].sy + (p[pulse.b].sy - p[pulse.a].sy) * pulse.t;
-          const sc = p[pulse.a].s + (p[pulse.b].s - p[pulse.a].s) * pulse.t;
-          const fa = pulse.t < .5 ? pulse.t * 2 : (1 - pulse.t) * 2;
-          const r = Math.max(2, 6 * sc);
-          const g = ctx.createRadialGradient(px, py, 0, px, py, r * 3);
-          g.addColorStop(0, `rgba(${nodeColor},${fa * .7})`);
-          g.addColorStop(1, `rgba(${nodeColor},0)`);
-          ctx.beginPath(); ctx.arc(px, py, r * 3, 0, Math.PI * 2);
-          ctx.fillStyle = g; ctx.fill();
-          ctx.beginPath(); ctx.arc(px, py, r, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(${nodeColor},${fa})`; ctx.fill();
-        });
+        // Draw u-curves and v-curves
+        for (let i = 0; i <= GRID; i++) {
+          ctx.beginPath();
+          for (let j = 0; j <= GRID; j++) {
+            const p = pts[i][j];
+            if (j === 0) ctx.moveTo(p.sx, p.sy);
+            else ctx.lineTo(p.sx, p.sy);
+          }
+          const highlight = i % 4 === 0;
+          ctx.lineWidth = highlight ? 1.35 : 0.85;
+          ctx.strokeStyle = highlight
+            ? `rgba(${primaryRgb}, ${isDark ? 0.72 : 0.62})`
+            : `rgba(${subtleRgb}, ${isDark ? 0.22 : 0.22})`;
+          ctx.stroke();
+        }
 
-        // Nodes
-        order.forEach(i => {
-          const n = nodes[i], pp = p[i];
-          n.phase += .016;
-          const pulse = .5 + .5 * Math.sin(n.phase);
-          const r = Math.max(1.5, 5 * pp.s);
-          ctx.beginPath(); ctx.arc(pp.sx, pp.sy, r, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(${nodeColor},${.3 + .2 * pulse})`; ctx.fill();
-          const g = ctx.createRadialGradient(pp.sx, pp.sy, 0, pp.sx, pp.sy, r * 4);
-          g.addColorStop(0, `rgba(${nodeColor},${.06 * pulse})`);
-          g.addColorStop(1, `rgba(${nodeColor},0)`);
-          ctx.beginPath(); ctx.arc(pp.sx, pp.sy, r * 4, 0, Math.PI * 2);
-          ctx.fillStyle = g; ctx.fill();
-          // Move
-          n.x += n.vx; n.y += n.vy; n.z += n.vz;
-          if (Math.abs(n.x) > 400) n.vx *= -1;
-          if (Math.abs(n.y) > 340) n.vy *= -1;
-          if (Math.abs(n.z) > 240) n.vz *= -1;
-        });
+        for (let j = 0; j <= GRID; j++) {
+          ctx.beginPath();
+          for (let i = 0; i <= GRID; i++) {
+            const p = pts[i][j];
+            if (i === 0) ctx.moveTo(p.sx, p.sy);
+            else ctx.lineTo(p.sx, p.sy);
+          }
+          const highlight = j % 4 === 0;
+          ctx.lineWidth = highlight ? 1.25 : 0.8;
+          ctx.strokeStyle = highlight
+            ? `rgba(${primaryRgb}, ${isDark ? 0.62 : 0.52})`
+            : `rgba(${subtleRgb}, ${isDark ? 0.2 : 0.19})`;
+          ctx.stroke();
+        }
+
+        // Highlight local optimum node on the surface
+        const opt = pts[Math.floor(GRID * 0.35)][Math.floor(GRID * 0.62)];
+        ctx.beginPath();
+        ctx.arc(opt.sx, opt.sy, 4.2, 0, Math.PI * 2);
+        ctx.fillStyle = isDark ? '#34D399' : '#059669';
+        ctx.fill();
+        ctx.beginPath();
+        ctx.arc(opt.sx, opt.sy, 10, 0, Math.PI * 2);
+        ctx.fillStyle = isDark ? 'rgba(52, 211, 153, 0.22)' : 'rgba(5, 150, 105, 0.16)';
+        ctx.fill();
+
+        if (!prefersReduced) {
+          t += 0.012;
+          requestAnimationFrame(render);
+        }
       }
 
-      init(); draw();
+      resize();
+      render();
     })();
 
-    // ═══════════════════════════════════════════════════════════════════════
-    //  SKILLS — floating ambient cloud + ticker
-    // ═══════════════════════════════════════════════════════════════════════
-    const SKILL_POOL = ['PyTorch', 'ColPali', 'GNN', 'Computer Vision', 'NLP', 'Gymnasium', 'FastAPI', 'Multi-Task Learning', 'SARIMA', 'ResNet50', 'Deep Learning', 'RL', 'HuggingFace', 'Transformers', 'LLMs', 'Scikit-Learn', 'Docker', 'FAISS', 'PyTorch Geometric', 'Oracle', 'Streamlit', 'Pandas'];
-
-    // Floating skill labels on the hero neural-canvas graph
-    function launchSkill() {
-      const cloud = document.getElementById('skill-cloud');
-      if (!cloud) return;
-      const el = document.createElement('span');
-      el.className = 'fskill';
-      el.textContent = SKILL_POOL[Math.floor(Math.random() * SKILL_POOL.length)];
-      // Spread across the full hero area, avoid the very center where the name sits
-      const side = Math.random() > .5;
-      el.style.left = side
-        ? (3 + Math.random() * 28) + '%'   // left zone
-        : (62 + Math.random() * 30) + '%';  // right zone
-      el.style.top = (8 + Math.random() * 78) + '%';
-      el.style.opacity = '0';
-      el.style.transform = 'translateY(8px) scale(.94)';
-      cloud.appendChild(el);
-      setTimeout(() => { el.style.opacity = '.65'; el.style.transform = 'translateY(0) scale(1)'; }, 40);
-      setTimeout(() => {
-        el.style.opacity = '0'; el.style.transform = 'translateY(-12px) scale(.94)';
-        setTimeout(() => el.remove(), 600);
-      }, 2000 + Math.random() * 1400);
-    }
-    setInterval(launchSkill, 380);
-
-    // Ticker animation — typewriter cycling through skills
-    (function () {
-      const el = document.getElementById('ticker-val');
-      if (!el) return;
-      const list = ['PyTorch & PyTorch Geometric', 'Vision-Language Retrieval (ColPali)', 'Neural Delta Hedging & Quant ML', 'Reinforcement Learning (Gymnasium)', 'Graph Neural Networks', 'NLP & Transformers', 'FastAPI + LangGraph RAG'];
-      let idx = 0;
-      function typeWord(word, done) {
-        let i = 0;
-        el.textContent = '';
-        const t = setInterval(() => {
-          el.textContent += word[i++];
-          if (i >= word.length) { clearInterval(t); setTimeout(done, 1400); }
-        }, 52);
-      }
-      function eraseWord(done) {
-        const t = setInterval(() => {
-          el.textContent = el.textContent.slice(0, -1);
-          if (!el.textContent.length) { clearInterval(t); done(); }
-        }, 28);
-      }
-      function cycle() {
-        typeWord(list[idx], () => eraseWord(() => { idx = (idx + 1) % list.length; cycle(); }));
-      }
-      setTimeout(cycle, 1200);
-    })();
-
-    // ═══════════════════════════════════════════════════════════════════════
-    //  GSAP — scroll reveals + hero entrance (BUG-FREE version)
-    // ═══════════════════════════════════════════════════════════════════════
-    gsap.registerPlugin(ScrollTrigger);
-
-    // ── Hero: initialize hidden via GSAP (not CSS), then animate in ──────
-    // This avoids the opacity:0 CSS class conflict that caused disappearing
-    const heroEls = ['#h-tag', '#h-name .ln .word', '#h-role', '#h-desc', '#h-btns'];
-    gsap.set(heroEls, { opacity: 0, y: 36 });
-    gsap.to('#h-tag', { opacity: 1, y: 0, duration: .8, delay: .3, ease: 'power3.out' });
-    gsap.to('#h-name .ln .word', { opacity: 1, y: 0, duration: .9, delay: .55, ease: 'power3.out', stagger: .12 });
-    gsap.to('#h-role', { opacity: 1, y: 0, duration: .8, delay: .9, ease: 'power3.out' });
-    gsap.to('#h-desc', { opacity: 1, y: 0, duration: .8, delay: 1.05, ease: 'power3.out' });
-    gsap.to('#h-btns', { opacity: 1, y: 0, duration: .8, delay: 1.2, ease: 'power3.out' });
-
-    // ── Typing role after hero appears ───────────────────────────────────
+    // ── Subtle role crossfade ─────────────────────────────────────────────
     const ROLES = {
-      en: ['AI / Machine Learning Engineer', 'Computer Vision Researcher', 'Applied Mathematician', 'Deep Learning Practitioner', 'Graph Neural Network Specialist'],
-      fr: ['Ingénieur IA / Machine Learning', 'Chercheur en vision par ordinateur', 'Mathématicien appliqué', 'Spécialiste du deep learning', 'Spécialiste des réseaux de neurones graphes']
+      en: [
+        'AI / Machine Learning Engineer',
+        'Multimodal & Vision-Language Researcher',
+        'Applied Mathematician · ENSIIE & M2IA',
+        'Quantitative ML & RL Practitioner'
+      ],
+      fr: [
+        'Ingénieur IA / Machine Learning',
+        'Chercheur en IA multimodale & Vision-Langage',
+        'Mathématicien appliqué · ENSIIE & M2IA',
+        'Spécialiste ML quantitatif & RL'
+      ]
     };
-    let ri = 0;
-    setTimeout(() => {
-      const roleEl = document.getElementById('h-role');
-      roleEl.innerHTML = '<strong>' + ROLES[currentLanguage][0] + '</strong>';
-      function cycleRole() {
-        ri = (ri + 1) % ROLES[currentLanguage].length;
-        gsap.to(roleEl, {
-          opacity: 0, y: -8, duration: .28, onComplete: () => {
-            roleEl.innerHTML = '<strong>' + ROLES[currentLanguage][ri] + '</strong>';
-            gsap.fromTo(roleEl, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: .32 });
-          }
-        });
-      }
-      setInterval(cycleRole, 2800);
-    }, 1400);
+    let roleIdx = 0;
+    const roleEl = document.getElementById('h-role');
+    setInterval(() => {
+      roleIdx = (roleIdx + 1) % ROLES[currentLanguage].length;
+      roleEl.style.opacity = '0';
+      setTimeout(() => {
+        roleEl.textContent = ROLES[currentLanguage][roleIdx];
+        roleEl.style.opacity = '1';
+      }, 220);
+    }, 3400);
 
-    // ── Scroll reveals ───────────────────────────────────────────────────
-    function reveal(el, extra = {}) {
-      gsap.fromTo(el,
-        { opacity: 0, y: 26 },
-        {
-          opacity: 1, y: 0, duration: .75, ease: 'power3.out',
-          scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' },
-          ...extra
+    // ── Scroll reveal & active nav ────────────────────────────────────────
+    const navEl = document.getElementById('site-nav');
+    const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+    const secIds = ['about', 'skills', 'experience', 'projects', 'education', 'contact'];
+
+    window.addEventListener('scroll', () => {
+      navEl.classList.toggle('scrolled', window.scrollY > 12);
+      let current = '';
+      for (const id of secIds) {
+        const el = document.getElementById(id);
+        if (el && window.scrollY >= el.offsetTop - 180) current = id;
+      }
+      navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current));
+    }, { passive: true });
+
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          io.unobserve(entry.target);
         }
-      );
-    }
-
-    document.querySelectorAll('.lbl,.stitle,.about-g,.stats,.tl,.ag,.eg,.cg,.skill-ticker,.skill-cats').forEach(el => reveal(el));
-    document.querySelectorAll('.sc').forEach((el, i) => reveal(el, { delay: i * .08 }));
-    document.querySelectorAll('.ac,.ec,.fbar').forEach((el, i) => reveal(el, { delay: i * .06 }));
-
-    // Counter animations
-    document.querySelectorAll('.sn').forEach(el => {
-      const end = +el.dataset.to, sfx = el.dataset.sfx || '';
-      ScrollTrigger.create({
-        trigger: el, start: 'top 88%', once: true,
-        onEnter: () => gsap.to({ v: 0 }, {
-          v: end, duration: 1.5, ease: 'power2.out',
-          onUpdate() { el.textContent = Math.round(this.targets()[0].v) + sfx; }
-        })
       });
-    });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-    // Skill tags stagger in
-    ScrollTrigger.create({
-      trigger: '.skill-cats', start: 'top 88%', once: true,
-      onEnter: () => gsap.fromTo('.tag', { opacity: 0, scale: .88, y: 12 }, {
-        opacity: 1, scale: 1, y: 0, duration: .45, stagger: .04, ease: 'back.out(1.4)'
-      })
-    });
-
-    // ═══════════════════════════════════════════════════════════════════════
-    //  PROJECTS — render + filter
-    // ═══════════════════════════════════════════════════════════════════════
+    // ── Projects rendering, filtering, and search ─────────────────────────
     function documentViewerUrl(fileUrl) {
-      if (fileUrl.toLowerCase().endsWith('.pdf')) {
-        return fileUrl;
-      }
+      if (fileUrl.toLowerCase().endsWith('.pdf')) return fileUrl;
       return `https://docs.google.com/gview?url=${encodeURIComponent(fileUrl)}`;
     }
 
-    function renderProjects(filter) {
-      const grid = document.getElementById('pgrid');
-      grid.innerHTML = '';
-      let list = filter === 'All' ? [...PROJECTS] : PROJECTS.filter(p => p.category === filter);
-      list.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
-      list.forEach(p => {
-        const localized = currentLanguage === 'fr' ? (PROJECT_FR[p.title] || {}) : {};
-        const title = localized.title || p.title;
-        const category = currentLanguage === 'fr' ? (CATEGORY_FR[p.category] || p.category) : p.category;
-        const description = localized.desc || p.desc;
-        const dateText = (currentLanguage === 'fr' && p.dateFr) ? p.dateFr : p.date;
-        const d = document.createElement('div');
-        d.className = 'pc' + (p.featured ? ' feat' : '');
-        const codeLabel = currentLanguage === 'fr' ? 'Code' : 'Code';
-        const reportLabel = currentLanguage === 'fr' ? (p.reportLabelFr || 'Rapport') : (p.reportLabel || 'Report');
-        const presentationLabel = currentLanguage === 'fr' ? 'Présentation' : 'Presentation';
-        const demoLabel = currentLanguage === 'fr' ? 'Démo' : 'Demo';
-        const featuredLabel = currentLanguage === 'fr' ? 'À la une' : 'Featured';
-        const ongoingLabel = currentLanguage === 'fr' ? 'En cours' : 'Ongoing';
-        const gh = p.github ? `<a href="${p.github}" target="_blank" rel="noopener noreferrer" class="plink btn-code" title="View Source Code on GitHub"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>${codeLabel}</a>` : '';
-        const rep = p.report ? `<a href="${documentViewerUrl(p.report)}" target="_blank" rel="noopener noreferrer" class="plink btn-rep" title="Open Technical Report / Research Paper"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>${reportLabel}</a>` : '';
-        const pres = p.presentation ? `<a href="${documentViewerUrl(p.presentation)}" target="_blank" rel="noopener noreferrer" class="plink btn-pres" title="Open Presentation Deck / Defense Slides"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>${presentationLabel}</a>` : '';
-        const dm = p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener noreferrer" class="plink btn-demo" style="color:var(--pri)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>${demoLabel}</a>` : '';
-        const fb = p.featured ? `<div class="fbadge"><svg width="10" height="10" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>${featuredLabel}</div>` : (p.ongoing ? `<div class="obadge"><span class="obadge-dot"></span>${ongoingLabel}</div>` : '');
-        d.innerHTML = `${fb}<div class="pcat">${category}</div><div class="ptitle">${title}</div><div class="pdate">${dateText}</div><div class="pdesc">${description}</div><div class="ptags">${p.tags.map(t => `<span class="ptag">${t}</span>`).join('')}</div><div class="plinks">${gh}${rep}${pres}${dm}</div>`;
-        // 3D tilt
-        d.addEventListener('mousemove', e => {
-          const r = d.getBoundingClientRect();
-          const x = ((e.clientX - r.left) / r.width - .5) * 14, y = ((e.clientY - r.top) / r.height - .5) * -14;
-          d.style.transform = `perspective(800px) rotateY(${x}deg) rotateX(${y}deg)`;
-        });
-        d.addEventListener('mouseleave', () => {
-          d.style.transition = 'transform .5s ease,border-color .25s,box-shadow .25s';
-          d.style.transform = '';
-          setTimeout(() => d.style.transition = '', 500);
-        });
-        grid.appendChild(d);
+    function buildCardHTML(p, isFeaturedCard) {
+      const loc = currentLanguage === 'fr' ? (PROJECT_FR[p.title] || {}) : {};
+      const title = loc.title || p.title;
+      const category = currentLanguage === 'fr' ? (CATEGORY_FR[p.category] || p.category) : p.category;
+      const desc = loc.desc || p.desc;
+      const dateText = (currentLanguage === 'fr' && p.dateFr) ? p.dateFr : p.date;
+
+      const codeLabel = 'Code';
+      const reportLabel = currentLanguage === 'fr' ? (p.reportLabelFr || 'Rapport') : (p.reportLabel || 'Report');
+      const presLabel = currentLanguage === 'fr' ? 'Présentation' : 'Slides';
+      const demoLabel = currentLanguage === 'fr' ? 'Démo live' : 'Live Demo';
+      const featuredLabel = currentLanguage === 'fr' ? 'Sélection' : 'Featured';
+      const ongoingLabel = currentLanguage === 'fr' ? 'En cours' : 'Ongoing';
+
+      const statusBadge = p.ongoing
+        ? `<span class="badge-ongoing"><span class="badge-ongoing-dot"></span>${ongoingLabel}</span>`
+        : (p.featured && !isFeaturedCard ? `<span class="badge-featured">${featuredLabel}</span>` : '');
+
+      const links = [];
+      if (p.demo) {
+        links.push(`<a href="${p.demo}" target="_blank" rel="noopener noreferrer" class="p-link p-demo"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>${demoLabel}</a>`);
+      }
+      if (p.github) {
+        links.push(`<a href="${p.github}" target="_blank" rel="noopener noreferrer" class="p-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>${codeLabel}</a>`);
+      }
+      if (p.report) {
+        links.push(`<a href="${documentViewerUrl(p.report)}" target="_blank" rel="noopener noreferrer" class="p-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>${reportLabel}</a>`);
+      }
+      if (p.presentation) {
+        links.push(`<a href="${documentViewerUrl(p.presentation)}" target="_blank" rel="noopener noreferrer" class="p-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>${presLabel}</a>`);
+      }
+
+      return `
+        <article class="project-card${isFeaturedCard ? ' is-featured' : ''}">
+          <div class="project-top">
+            <span class="project-cat">${category}</span>
+            <span class="project-meta-right">
+              ${statusBadge}
+              <span class="project-date">${dateText}</span>
+            </span>
+          </div>
+          <h3 class="project-title">${title}</h3>
+          <p class="project-desc">${desc}</p>
+          <div class="project-tags">${p.tags.map(t => `<span class="project-tag">${t}</span>`).join('')}</div>
+          <div class="project-links">${links.join('')}</div>
+        </article>
+      `;
+    }
+
+    function renderProjects() {
+      const root = document.getElementById('projects-root');
+      const countEl = document.getElementById('results-count');
+      const q = searchQuery.trim().toLowerCase();
+
+      const filtered = PROJECTS.filter(p => {
+        if (activeProjectFilter !== 'All' && p.category !== activeProjectFilter) return false;
+        if (!q) return true;
+        const loc = PROJECT_FR[p.title] || {};
+        const hay = [p.title, p.desc, p.category, ...p.tags, loc.title || '', loc.desc || ''].join(' ').toLowerCase();
+        return hay.includes(q);
       });
-      gsap.from(grid.querySelectorAll('.pc'), { opacity: 0, y: 22, duration: .42, stagger: .07, ease: 'power3.out' });
+
+      countEl.textContent = currentLanguage === 'fr'
+        ? `${filtered.length} / ${PROJECTS.length} projets`
+        : `Showing ${filtered.length} of ${PROJECTS.length} projects`;
+
+      if (!filtered.length) {
+        const msg = currentLanguage === 'fr'
+          ? 'Aucun projet ne correspond à cette recherche. Essayez un autre mot-clé ou réinitialisez le filtre.'
+          : 'No projects match this filter. Try another keyword or switch back to All.';
+        root.innerHTML = `<div class="empty-state">${msg}</div>`;
+        return;
+      }
+
+      // Split into Featured Spotlight + Archive only when viewing All without a search query
+      if (activeProjectFilter === 'All' && !q) {
+        const featured = filtered.filter(p => p.featured);
+        const archive = filtered.filter(p => !p.featured);
+        const featHeading = currentLanguage === 'fr' ? `Sélection mise en avant (${featured.length})` : `Flagship Selection (${featured.length})`;
+        const archHeading = currentLanguage === 'fr' ? `Archives & projets en cours (${archive.length})` : `Engineering Archive & Ongoing (${archive.length})`;
+        root.innerHTML = `
+          <div class="projects-group-label">${featHeading}</div>
+          <div class="featured-grid">${featured.map(p => buildCardHTML(p, true)).join('')}</div>
+          <div class="projects-group-label">${archHeading}</div>
+          <div class="archive-grid">${archive.map(p => buildCardHTML(p, false)).join('')}</div>
+        `;
+      } else {
+        const sorted = [...filtered].sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+        root.innerHTML = `<div class="featured-grid">${sorted.map(p => buildCardHTML(p, p.featured)).join('')}</div>`;
+      }
     }
 
     function buildFilters() {
@@ -2799,16 +2816,34 @@
       const bar = document.getElementById('fbar');
       bar.innerHTML = '';
       cats.forEach(cat => {
-        const b = document.createElement('button');
-        b.className = 'fb' + (cat === activeProjectFilter ? ' on' : '');
-        b.textContent = currentLanguage === 'fr' ? (CATEGORY_FR[cat] || cat) : cat;
-        b.onclick = () => {
+        const cnt = cat === 'All' ? PROJECTS.length : PROJECTS.filter(p => p.category === cat).length;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'filter-btn' + (cat === activeProjectFilter ? ' active' : '');
+        const label = currentLanguage === 'fr' ? (CATEGORY_FR[cat] || cat) : cat;
+        btn.innerHTML = `<span>${label}</span><span class="filter-count">${cnt}</span>`;
+        btn.addEventListener('click', () => {
           activeProjectFilter = cat;
           buildFilters();
-          renderProjects(activeProjectFilter);
-        };
-        bar.appendChild(b);
+          renderProjects();
+        });
+        bar.appendChild(btn);
       });
+    }
+
+    document.getElementById('project-search').addEventListener('input', e => {
+      searchQuery = e.target.value;
+      renderProjects();
+    });
+
+    // ── Bilingual EN / FR switching ───────────────────────────────────────
+    const textWalker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    while (textWalker.nextNode()) {
+      const node = textWalker.currentNode;
+      if (!node.parentElement) continue;
+      if (node.parentElement.closest('#projects-root, #fbar, #language-btn, #results-count, #h-role, script, style')) continue;
+      const key = node.nodeValue.trim().replace(/\s+/g, ' ');
+      if (key) staticTextNodes.push({ node, original: node.nodeValue, key });
     }
 
     function applyLanguage() {
@@ -2816,47 +2851,28 @@
       staticTextNodes.forEach(({ node, original, key }) => {
         node.nodeValue = currentLanguage === 'fr' ? (STATIC_FR[key] || original) : original;
       });
-      const languageButton = document.getElementById('language-btn');
-      languageButton.textContent = currentLanguage === 'en' ? 'FR' : 'EN';
-      languageButton.setAttribute('aria-label', currentLanguage === 'en' ? 'Switch language to French' : 'Passer le site en anglais');
-      const role = document.getElementById('h-role');
-      role.innerHTML = `<strong>${ROLES[currentLanguage][0]}</strong>`;
-      ri = 0;
+      const langBtn = document.getElementById('language-btn');
+      langBtn.textContent = currentLanguage === 'en' ? 'FR' : 'EN';
+      langBtn.setAttribute('aria-label', currentLanguage === 'en' ? 'Switch language to French' : 'Passer le site en anglais');
+
+      const searchEl = document.getElementById('project-search');
+      searchEl.placeholder = currentLanguage === 'fr'
+        ? 'Rechercher un projet, modèle ou outil (ex. PyTorch, RAG, RL)...'
+        : 'Search projects, models, or tech (e.g. PyTorch, RAG, RL)...';
+
+      roleIdx = 0;
+      roleEl.textContent = ROLES[currentLanguage][0];
       buildFilters();
-      renderProjects(activeProjectFilter);
+      renderProjects();
     }
 
-    const textWalker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
-    while (textWalker.nextNode()) {
-      const node = textWalker.currentNode;
-      if (node.parentElement.closest('#pgrid, #fbar, #language-btn')) continue;
-      const key = node.nodeValue.trim().replace(/\s+/g, ' ');
-      if (key) staticTextNodes.push({ node, original: node.nodeValue, key });
-    }
     document.getElementById('language-btn').addEventListener('click', () => {
       currentLanguage = currentLanguage === 'en' ? 'fr' : 'en';
       localStorage.setItem('portfolio-language', currentLanguage);
       applyLanguage();
     });
+
     applyLanguage();
-
-    // ═══════════════════════════════════════════════════════════════════════
-    //  NAV — scrolled state + active section highlight
-    // ═══════════════════════════════════════════════════════════════════════
-    const nav = document.getElementById('nav');
-    const secIds = ['about', 'skills', 'experience', 'projects', 'achievements', 'education', 'contact'];
-    const navAs = document.querySelectorAll('.nav-links a[href^="#"]');
-
-    window.addEventListener('scroll', () => {
-      nav.classList.toggle('scrolled', window.scrollY > 50);
-      nav.classList.toggle('up', window.scrollY <= 50);
-      let cur = '';
-      secIds.forEach(id => {
-        const el = document.getElementById(id);
-        if (el && window.scrollY >= el.offsetTop - 200) cur = id;
-      });
-      navAs.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + cur));
-    }, { passive: true });
   </script>
 </body>
 
